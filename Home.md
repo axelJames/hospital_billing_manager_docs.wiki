@@ -1,1 +1,1 @@
-Welcome to the hospital_billing_manager wiki!
+* [Karunya Benevolent Fund Software Requrements](https://github.com/immkg/hospital_billing_manager/wiki/Karunya-Benevolent-Fund-Software)
