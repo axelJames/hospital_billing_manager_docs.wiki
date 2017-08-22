@@ -1,6 +1,6 @@
 # Team Meeting Minutes
 # Indian Institute of Technology, Palakkad
-**(Meeting Minutes : 22th August)**
+**(Meeting Minutes : 22nd August)**
 
 **(8:30 p.m.,New Computer lab,IITPKD)**
 ## Team Members:
