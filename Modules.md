@@ -3,7 +3,7 @@
 * [Pharmacy module](https://github.com/immkg/hospital_billing_manager/wiki/Pharmacy-Module)
 * [Registration module](https://github.com/immkg/hospital_billing_manager/wiki/Registration-Module)
 * [Cath lab supplier module](https://github.com/immkg/hospital_billing_manager/wiki/Cath-Lab-supplier-module)
-* [Login module]()
+* [Login module](https://github.com/immkg/hospital_billing_manager/wiki/Login-module)
 * [Config/Settings/Previlages]()
 * [Patient's account]()
 * [Bill settlement module]()
