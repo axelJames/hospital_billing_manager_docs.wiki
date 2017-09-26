@@ -7,6 +7,8 @@
         * make prescription available for pharmacies
         * print type1 Form
     * Else print ordinary form (type 2 form). patient can collect the reimbursement
+3. Random validation number generation (target : submit of prescription enter)
+    * create a random number to be printed on the prescription. This will be used along with prescription number to allow pharmacist access to the prescription.
 
 1. Add new medicines/ update medicine prices in database (target : operator)
     * Add medicines and prices in bulk
