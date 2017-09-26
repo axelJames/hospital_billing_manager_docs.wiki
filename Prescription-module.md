@@ -2,7 +2,7 @@
     * Auto complete for medicine names in drop down menu.
     * Edit on previous prescription.
 
-1. Rough cost estimation (target : operator)
+2. Rough cost estimation (target : submit of prescription enter)
     * If current balance - rough estimate > minimum balance then 
         * make prescription available for pharmacies
         * print type1 Form
