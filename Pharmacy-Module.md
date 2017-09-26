@@ -1,5 +1,5 @@
-1. Pharmacy gets a module through which they can view the prescription if they type in 
-Module given to pharmacy.
+ 
+###Module given to pharmacy.###
 1. login
     * pharmacist logs in with given user_name & password. 
 1. view prescription 
@@ -10,10 +10,15 @@ Module given to pharmacy.
     * edit access to qty. of medicine provided (individual)
         * max. qty to be entered will come as placeholder in form against each medicine.
         * qty. entered <= qty. given in draft. (check)
-    * total amount
+    * total amount (mandatory).
     * bill number (mandatory). 
 1. submit of edited prescription, 
     * send draft to prescription module (which will update the prescription draft shown to the next pharmacy, etc)
+###NB:###
+1. As is currently practiced, pharmacist will have to mark the medicines given on the printed prescription present  with the purchaser.
+Other options : ( all these options are given as a backup plan so that if network fails, other pharmacy will still know what all medicines are yet to be given)
+    1. module can print the draft of medicines catered by this pharmacy. (provided, it is given access to pharmacy's printer.)
+    1. since pharmacy gives a copy of its bill to the patient, this could be used by the next pharmacy.
 
-
+ 
 
