@@ -1,5 +1,5 @@
  
-###Module given to pharmacy.
+### Module given to pharmacy.
 1. login
     * pharmacist logs in with given user_name & password. 
 1. view prescription 
