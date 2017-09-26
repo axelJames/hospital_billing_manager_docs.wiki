@@ -1,5 +1,5 @@
  
-###Module given to pharmacy.###
+###Module given to pharmacy.
 1. login
     * pharmacist logs in with given user_name & password. 
 1. view prescription 
@@ -14,7 +14,7 @@
     * bill number (mandatory). 
 1. submit of edited prescription, 
     * send draft to prescription module (which will update the prescription draft shown to the next pharmacy, etc)
-###NB:###
+###NB:
 1. As is currently practiced, pharmacist will have to mark the medicines given on the printed prescription present  with the purchaser.
 Other options : ( all these options are given as a backup plan so that if network fails, other pharmacy will still know what all medicines are yet to be given)
     1. module can print the draft of medicines catered by this pharmacy. (provided, it is given access to pharmacy's printer.)
