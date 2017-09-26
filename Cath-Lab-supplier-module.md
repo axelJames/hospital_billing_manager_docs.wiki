@@ -1,8 +1,10 @@
 ### Module for Suppliers
+
 - Register supplier 
     - Name of supplier
     - License number
     - Other details as required
+    - Create supplier account <!--- To be linked to account generating module --->
 - Manage suppliers Account 
     - If Consumables are supplied (as requested by cath lab) 
          - Amount added to suppliers account (transferred from Cath lab account)
