@@ -5,7 +5,7 @@
 * [Cath lab supplier module](https://github.com/immkg/hospital_billing_manager/wiki/Cath-Lab-supplier-module)
 * [Login module](https://github.com/immkg/hospital_billing_manager/wiki/Login-module)
 * [Config/Settings/Privileges]()
-* [Patient's account]()
+* [Patient's account](https://github.com/immkg/hospital_billing_manager/wiki/Patient-Account)
 * [Bill settlement module]()
 * [Doctor details]()
 * [Search module]()
