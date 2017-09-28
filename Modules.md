@@ -9,4 +9,4 @@
 * [Bill settlement module]()
 * [Doctor details]()
 * [Search module]()
-* [KBF Hospital account]()
+* [Hospital account]()
