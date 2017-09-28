@@ -1,4 +1,4 @@
-## TEST CASES
+## Test Cases
 #### ( Add possible test cases here. )
 1. estimate < balance < bill amount : To avoid this case, Keep min account balance.
 	* soln 1 : if current Balance < min Balance , patient will have to pay for the medicine. Bill amount / or part of it will be
