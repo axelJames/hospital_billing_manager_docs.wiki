@@ -9,6 +9,4 @@
     * Amount is deduced from Both CathLab Account and Patient account (similar to Pharmacy)
     * For Consumables Money is transferred to Supplier's account.
 
- 
-
-
+:question: Making Cath lab account as a sum of patient account under Cath lab instead of Double Accounting (in Cath lab and patient account).
