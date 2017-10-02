@@ -5,3 +5,4 @@
 * [11th Sep 2017](https://github.com/immkg/hospital_billing_manager/wiki/11-Sep-2017)
 * [20th Sep 2017](https://github.com/immkg/hospital_billing_manager/wiki/Team-Meeting-Minutes-20th-September)
 * [26th Sep 2017](https://github.com/immkg/hospital_billing_manager/wiki/26-Sep-2017)
+* [28th Sep 2017](https://github.com/immkg/hospital_billing_manager/wiki/Team-Meeting-Minutes-28th-September)
