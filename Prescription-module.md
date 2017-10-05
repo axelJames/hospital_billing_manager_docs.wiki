@@ -3,6 +3,7 @@
     * Edit on previous prescription.
 
 2. Rough cost estimation (target : submit of prescription enter)
+    * Cost estimate : sum over medicines of max. over pharmacies of max. over brands of medicine.
     * If current balance - rough estimate > minimum balance then 
         * make prescription available for pharmacies
         * print type1 Form
@@ -13,6 +14,7 @@
 1. Add new medicines/ update medicine prices in database (target : operator)
     * Add medicines and prices in bulk
     * Add medicines individually
+
     * Update prices of medicines
 
 1. Modify 'current prescription draft' (target : on pharmacy module submit)
