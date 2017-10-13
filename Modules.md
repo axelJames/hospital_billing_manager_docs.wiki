@@ -10,3 +10,4 @@
 * [Doctor details]()
 * [Search module]()
 * [Hospital account]()
+* [questionnaire](https://github.com/immkg/hospital_billing_manager/wiki/module-questionnaire)
