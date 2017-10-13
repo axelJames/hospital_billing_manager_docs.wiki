@@ -1,5 +1,13 @@
  
 ### Module given to pharmacy.
+
+* fields in interface for pharmacist :
+	* patient name, id, prescription number.
+	* medicine list, quantity required  , auto-filled price. 
+	* field to fill bill number 
+	* total amount
+	* editable fields : qty (<= qty required), price, bill number
+
 1. login
     * pharmacist logs in with given user_name & password. 
 1. view prescription 
