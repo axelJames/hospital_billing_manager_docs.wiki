@@ -31,23 +31,33 @@ prescription module :
 	* again operator makes prescription.
 	* error can be identified only at the hospital pharmacy end. 
 	* how long to allow changes ? to just previous prescription?
-	
-	
-	
-	
-	
+		* edit before print, cancel for 10min after print. need explntn for cancellation.
 * edit other prescriptions? or just last prescription ? lock presc. edit after printout taken? is that okay?
-* save logged in operator's id with prescript.?
-* random number generate (how long, numeric only?, how to, discard after all bills in?)
+	* prescrip of last 10min
 
+
+* save logged in operator's id with prescript.?
+	* save, dont print
+* random number generate (how long, numeric only?, how to, discard after all bills in?)
+	* 4 digits, numeric. 
 
 pharm. module :
 ---------------
 * make unsettled prescription avail. to pharm 1. (dont show it to pharm 2 now?)
+	* 1. not to 2.
+* karunya closes at 5. opens at ?
+	in remaining time , make available to pharm. 2. and pharm. 1. 
+* karunya leave , then operator has to change option. reason.
+* 
+
 * pharmacist edit ? :
 	* enter prescription no. 
 	* enter random number. 
 	*valid ?
+	
+----------------------------------------------------------------------------	
+	
+	
 * options / interface for pharmacist :
 	* 
 
