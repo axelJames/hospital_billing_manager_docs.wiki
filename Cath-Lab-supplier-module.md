@@ -3,7 +3,7 @@
 - Register supplier 
     - Name of supplier
     - License number
-    - :question: Other details to be included
+    - Other details to be included
     - Create supplier account 
 <!--- To be linked to account generating module --->
 - Manage suppliers Account 
