@@ -4,5 +4,3 @@
 2. Change Account type (Cath lab / General)
 2. Add Amount (Adds amount during Fund Allocation)
 3. Deducing Amount 
-
-:question: Details of patient to be included in Patient Account 
