@@ -4,19 +4,38 @@
 prescription module :
 --------------------
 * how to start ? what to use to add prescrip. (to get the interface)? patient name, kbf id, option?
-     - Unique ID is used to access Prescription 
+     - Unique ID is used to access Prescription . There Should be an option to search Patient
 * check to be done, whether acc. exists.
 * if no, :(
 * fields for prescription entering interface. 
     * autofill what all ? (name, id, choose details)
-    * medicine addition (what all fileds? general name, qty., contain usage instrns?, mark as given / not given, and ?
+		* doctors name ? (editable : auto. from patient details (main doc), edit->dont save), name, id
+    * medicine addition (what all fileds? generic name, qty., contain usage instrns?, mark as given / not given, and ?
+		* date, generic name, qty (autofill, editable), pres.no., usage instruction (default usage, 101etc, days,#, afterfood etc, option other edit)
+		* availability check box check => full# (editable), generate prescription with all meds for print (mark already given meds.) 
+		* bundle - select -> add # rows. editable.
     * generate prescription number ?
+    	* (2digit prefix year) + (6 digits)
     * autofill using previous prescriptions ? how previous? (pre, pre pre, .. ), auto-fill options? load whole prescription? select which meds. to load (load prescrip. to screen, give checkboxes)?
+    	*	click button - populate / unpopulate. just previous. whole prescription (edit), med. remove, add, pull first then others. 
     * if autofill, show autofill meds. in diff. color? to know which meds. have already been edited. 
+    	* later stage. 
     * if autofill with prev. prescription? load qty? load usage ? 
+    	* already mentioned.
     * look for duplicates of medicine in prescription? 
+    	* yes. point out if found. give option to remove row.
 * on click save, show preview (not another save button, just preview, without all the check boxes and stuff.).
+	* in print, list each med. once. indicate given, not, partial with qty.
 * edit option. in case save and then spot err.
+	* cancel prescr. , dont delete. 
+	* again operator makes prescription.
+	* error can be identified only at the hospital pharmacy end. 
+	* how long to allow changes ? to just previous prescription?
+	
+	
+	
+	
+	
 * edit other prescriptions? or just last prescription ? lock presc. edit after printout taken? is that okay?
 * save logged in operator's id with prescript.?
 * random number generate (how long, numeric only?, how to, discard after all bills in?)
