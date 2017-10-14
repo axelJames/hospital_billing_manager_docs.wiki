@@ -4,6 +4,7 @@
 prescription module :
 --------------------
 * how to start ? what to use to add prescrip. (to get the interface)? patient name, kbf id, option?
+     - Unique ID is used to access Prescription 
 * check to be done, whether acc. exists.
 * if no, :(
 * fields for prescription entering interface. 
