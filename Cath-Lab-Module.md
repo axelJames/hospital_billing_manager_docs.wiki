@@ -10,6 +10,6 @@
     * For Consumables Money is transferred to Supplier's account.
 1. View Unsettled Amount 
     * For Suppliers
-    * Total amount to be transfered to CathLab (Sum of patient account)
+    * Total amount to be transfered to CathLab (Sum of unsettled patient account)
 
 :question: Making Cath lab account as a sum of patient account under Cath lab instead of Double Accounting (in Cath lab and patient account).
