@@ -41,6 +41,38 @@ prescription module :
 * random number generate (how long, numeric only?, how to, discard after all bills in?)
 	* 4 digits, numeric. 
 
+fields :
+
+* max. storing table.
+	* generic name
+	* generic id.
+	* price (max. price if available in one of the regd. pharms. else , the estimate entered by the pharmacist (hsp)
+	* flag : available in one of the pharms?
+	* 	
+
+
+* med. list storing table.
+	* 
+
+*	med not in either pharms list - doc prescribes - 
+	* give pharmacist(hosp) option to add the med. in the max. storing table. with available in the pharmacies as false. 
+	* he enters estimate (pref. mrp). 
+	* 
+	* we add it to the prescrp. draft sent to the pharms. highlight to show that not in list. 
+	* if pharm. enters med. (they are giving it), 
+		* autogenerate an update med. price req. using the fields and send.
+		* follow discrepancy checks as always.  
+	* billing process goes on. on save, give message that req. for update has been sent. 
+	* in the system, treat it as a price update. on price update approval, check if the "avail. in one of pharms" flag,
+		* if true, update the price.
+		*else, 
+			* add another row.
+			* single table for pharms -> place price in correct pharm. set the price in other pharms to 0. when checking prices, 0 -> not present. 
+			* update the flag 
+			* discard the estimate entered by the pharmacist. 
+			* replace with this price.
+			
+
 pharm. module :
 ---------------
 * make unsettled prescription avail. to pharm 1. (dont show it to pharm 2 now?)
