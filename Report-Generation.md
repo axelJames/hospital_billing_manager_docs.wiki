@@ -41,3 +41,4 @@
     * cheque number (and date) used to meet expenditure   
 1. Detailed statements
 (to be enclosed with Covering Letter by the superintendent)
+    - Detailed statement of bills ( what are the details required in generating detailed statement ❓  )
