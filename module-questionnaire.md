@@ -158,7 +158,7 @@ cath. lab:
 
 Report Generation:
 ----------
-*  what are the details required in generating detailed statement ❓ 
+*  what are the details required in generating detailed statement of (Approved) Bills ❓ 
 
 
 miscellaneous :
