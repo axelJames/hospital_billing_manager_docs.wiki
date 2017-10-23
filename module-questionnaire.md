@@ -158,7 +158,8 @@ cath. lab:
 
 Report Generation:
 ----------
-*  what are the details required in generating detailed statement of (Approved) Bills ❓ 
+* What are details to be included in Enrollment slip (card/ slip given at registration) ❓ 
+* what are the details required in generating detailed statement of (Approved) Bills ❓ 
 
 
 miscellaneous :
