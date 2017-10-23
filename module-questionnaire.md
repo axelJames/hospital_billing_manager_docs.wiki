@@ -156,6 +156,11 @@ cath. lab:
 * add / remove / update procedure / its cost.
 * packages
 
+Report Generation:
+----------
+*  what are the details required in generating detailed statement ❓ 
+
+
 miscellaneous :
 ---------------
 
