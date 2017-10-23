@@ -35,7 +35,9 @@
         + Dated
 1. Genrate [Covering Letter by the superintendent](https://github.com/immkg/hospital_billing_manager/blob/master/documents/PROCEEDINGS%20OF%20THE%20SUPERINTENDENT%20and%20Covering%20Letter.docx.pdf)
     * Date and Letter Number 
-    * Total Number of Bills Submitted - Amount
-    * Bills transferred to Cathlab Section - Amount
+    * Total Number of Bills Submitted - with Amount
+    * Bills transferred to Cathlab Section - with Amount
     * Bills Paid from KBF section - Amount
     * cheque number (and date) used to meet expenditure   
+1. Detailed statements
+(to be enclosed with Covering Letter by the superintendent)
