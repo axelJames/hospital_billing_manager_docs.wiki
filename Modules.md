@@ -6,6 +6,7 @@
 * [Login module](https://github.com/immkg/hospital_billing_manager/wiki/Login-module)
 * [Config/Settings/Privileges]()
 * [Patient's account](https://github.com/immkg/hospital_billing_manager/wiki/Patient-Account)
+* [Report Generation](https://github.com/immkg/hospital_billing_manager/wiki/Report-Generation)
 * [Bill settlement module]()
 * [Doctor details]()
 * [Search module]()
