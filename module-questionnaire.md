@@ -71,7 +71,7 @@ fields :
 			* update the flag 
 			* discard the estimate entered by the pharmacist. 
 			* replace with this price.
-* option to add med. which is not in database given by phram. (in case med. available in phram. but not found in database) 		
+	
 
 pharm. module :
 ---------------
@@ -80,8 +80,8 @@ pharm. module :
 * karunya closes at 5. opens at ?
 	in remaining time , make available to pharm. 2. and pharm. 1. 
 * karunya leave , then operator has to change option. reason.
-* 
-
+* option to add med. which is not in database given by phram. (in case med. available in phram. but not found in database) 	
+*
 * pharmacist edit ? :
 	* enter prescription no. 
 	* enter random number. 
