@@ -52,7 +52,7 @@ fields :
 
 
 * med. list storing table.
-	* 
+        * 
 
 *	med not in either pharms list - doc prescribes - 
 	* give pharmacist(hosp) option to add the med. in the max. storing table. with available in the pharmacies as false. 
@@ -65,7 +65,7 @@ fields :
 	* billing process goes on. on save, give message that req. for update has been sent. 
 	* in the system, treat it as a price update. on price update approval, check if the "avail. in one of pharms" flag,
 		* if true, update the price.
-		*else, 
+		* else, 
 			* add another row.
 			* single table for pharms -> place price in correct pharm. set the price in other pharms to 0. when checking prices, 0 -> not present. 
 			* update the flag 
@@ -85,7 +85,7 @@ pharm. module :
 * pharmacist edit ? :
 	* enter prescription no. 
 	* enter random number. 
-	*valid ?
+	* valid ?
 	
 ----------------------------------------------------------------------------	
 	
