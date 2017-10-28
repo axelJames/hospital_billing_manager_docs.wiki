@@ -6,7 +6,7 @@
     * Amount in Patient Account is added to Catlab  Account
     * Patient Account is transfered to CathLab after the registration
 1. Deducing Amount for Procedure and Consumables.
-    * Amount is deduced from Both CathLab Account and Patient account (similar to Pharmacy)
+    * Amount is deduced from Patient account (similar to Pharmacy)
     * For Consumables Money is transferred to Supplier's account.
 1. View Unsettled Amount 
     * For Suppliers
