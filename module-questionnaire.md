@@ -71,7 +71,7 @@ fields :
 			* update the flag 
 			* discard the estimate entered by the pharmacist. 
 			* replace with this price.
-			
+* option to add med. which is not in database given by phram. (in case med. available in phram. but not found in database) 		
 
 pharm. module :
 ---------------
