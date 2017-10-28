@@ -2,6 +2,7 @@
 - Name of Government Hospital
 ## Details Required
 - Patient name
+- Age of Patient
 - ID card type and ID number
 - Address
 - IP Number
