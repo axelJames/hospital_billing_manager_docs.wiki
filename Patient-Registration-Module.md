@@ -9,11 +9,11 @@
 	2. ID number (taken from front-end 20 chars) \*
 - Address
 	Split into multiple fields - 
-			- address 1 \*
-			- address 2 
-			- city \*
-			- state
-			- pin code		
+	    - address 1 \*
+	    - address 2 
+            - city \*
+	    - state
+	    - pin code		
 			
 - Hospital Referance NUmber (Fill from Preautherization letter IP Number) (char 20) 
 - Date of admission (Date field ) (Fill from Preautherization letter)
