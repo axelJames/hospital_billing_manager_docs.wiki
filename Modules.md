@@ -1,7 +1,7 @@
 * [Prescription module](https://github.com/immkg/hospital_billing_manager/wiki/Prescription-module)
 * [Cath lab account](https://github.com/immkg/hospital_billing_manager/wiki/Cath-Lab-Module)
 * [Pharmacy module](https://github.com/immkg/hospital_billing_manager/wiki/Pharmacy-Module)
-* [Registration module](https://github.com/immkg/hospital_billing_manager/wiki/Patient-Registration-Module.md)
+* [Registration module](https://github.com/immkg/hospital_billing_manager/wiki/Patient-Registration-Module)
 * [Cath lab supplier module](https://github.com/immkg/hospital_billing_manager/wiki/Cath-Lab-supplier-module)
 * [Login module](https://github.com/immkg/hospital_billing_manager/wiki/Login-module)
 * [Patient's account](https://github.com/immkg/hospital_billing_manager/wiki/Patient-Account)
