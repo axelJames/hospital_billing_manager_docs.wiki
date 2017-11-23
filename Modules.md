@@ -1,7 +1,7 @@
 * [Patient registration module](https://github.com/immkg/hospital_billing_manager/wiki/Patient-Registration-Module)
 * [Patient's account](https://github.com/immkg/hospital_billing_manager/wiki/Patient-Account)  
 * [Login module](https://github.com/immkg/hospital_billing_manager/wiki/Login-module)
-* [Config/Settings/Privileges]()
+* [Config/Settings/Privileges](https://github.com/immkg/hospital_billing_manager/wiki/Config)
 * [User registration/Maintenance]()
 * [Prescription module](https://github.com/immkg/hospital_billing_manager/wiki/Prescription-module)
 * [Pharmacy module](https://github.com/immkg/hospital_billing_manager/wiki/Pharmacy-Module)
