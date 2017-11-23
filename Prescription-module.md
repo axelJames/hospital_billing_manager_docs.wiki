@@ -5,12 +5,12 @@
 - Prescription Object (json Object -> Array of dictionary having following entries) 
     + Generic ID (foreign Key)
     + Quantity (corresponding to Each Medicine ) (Int)
-    + Pharmacy (Char 50) (pharmacy from which medicine is purchased ) 
+    + Pharmacy (Char 50) (pharmacy from which medicine is purchased ) (Default : invalid)
          1. Hospital Pharmacy
          2. Karunya Pharmacy
          3. Others
     + Bill Number (Type :question: )
-    + Actual Price (INTEGER) (default : 0)
+    + Actual Price (INTEGER) (default : -1)
     + Remarks (Dosage) (Char 50)
 - Total Estimated Amount (INTEGER)
 - Total Actual Amount (INTEGER)
