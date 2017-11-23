@@ -5,7 +5,7 @@
 - Prescription Object (json Object -> Array of dictionary having following entries) 
     + Generic ID (foreign Key)
     + Quantity (corresponding to Each Medicine ) (Int)
-    + Pharmacy ID (Char 50) (pharmacy from which medicine is purchased ) 
+    + Pharmacy (Char 50) (pharmacy from which medicine is purchased ) 
          1. Hospital Pharmacy
          2. Karunya Pharmacy
          3. Others
