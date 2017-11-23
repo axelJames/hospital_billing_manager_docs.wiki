@@ -29,9 +29,11 @@
 - Disease \* (50 chars)
 - Treatment procedures recommended (100 chars)
 - Section (General / CathLab) (Default : General) (Choose One)
+- Doctor
 - Remark (150 chars)
 ## Other Details
 1. When a patient comes, he first registers using his KBF details.
 1. Initialize patient's account (setting priority in case of multiple funds-modification in future(?), amount ). 
 2. A printout facility should be made.
+3. Doctor field is required in the prescrition module to autofill doctor's name.
  
