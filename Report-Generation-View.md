@@ -4,6 +4,7 @@
 * all patients 
 * per patient details
 * per pharmacy details.
+* Cathlab expenditure details.
 
 ## Common Document Generation Fields
 For all  views per month and between two dates options should be available.  
@@ -50,3 +51,10 @@ Common parts to all reports
 * bill amount
 * Total bill amount
 * Number of bills
+
+## Cathlab expenditure details
+### Input fields
+* From date and To date / Month
+### Output fields
+* Available balance
+* Expenditure during these days
