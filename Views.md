@@ -1,0 +1,1 @@
+* [Report Generation](https://github.com/immkg/hospital_billing_manager/wiki/Report-Generation-View)
