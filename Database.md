@@ -22,6 +22,7 @@
 - KBF reference number (20 Chars) \*
 - Amount Recommended by Hospital  (7 digit Int)
 - Amount Applied from the KBF (7 digit Int)
+- Patient Account Number (unique Auto increment starts with 1 ) (1x,xxx,xxx,xxx)
 - Fund allocated  \* (7 digit Int)
 - Fund Allocation Order Number
 - PreAuthorized /Sanctioned () (Choose One ) \*
@@ -33,13 +34,24 @@
 - Status of treatment (Completed/Continuing/Discontinued/Expired/Referred to another Hospital)
 - Remark (150 chars) 
 
- 
+## Account Balance
+- Account Number 
+- Balance
+
+## KBF main Account Transactions
+- Type of Transaction (Debit/ Credit)
+- cheque number / transaction number
+- Account number 
+- Amount
+
 ## Patient account transactions
 - transaction ID
 - Patient ID 
-- Type(Bool: debit/credit)
+- Type (debit by direct transfer, debit by reimbursement , credit)
 - Amount
 - Date of transaction
+- Bill Number
+- Pharmacy ID (Default : 0)
 - Purpose: any of given below
     - Investigations
     - Drugs
@@ -76,8 +88,6 @@
     + Remarks (Dosage) (Char 50)
 - Total Estimated Amount (INTEGER)
 
-
-
 ## pharmacyBills
 - Prescription ID
 - Bill number
@@ -92,21 +102,25 @@
 - Amount
 - Status ( Discrepancy / Verified / Settled)
 
-## users
-## pharmacies
-- ID
-- Name
-- Last Settled date(?)
-
-## suppliers
-- ID
-- Name
-- license number
-
 ## SuppliersTransactions
 - Supplier_ID
 - cheque number/ Transaction Number
 - transaction_Date
 - Amount
 - Bill Number
+
+## users
+## pharmacies
+- ID ( start from 1)(0 is INVALID)
+- Name
+- Pharmacy Account Number (2x,xxx,xxx,xxx)
+- Last Settled date(?)
+
+## suppliers
+- ID
+- Supplier Account Number (3x,xxx,xxx,xxx)
+- Name
+- license number
+
+
 ## roles
