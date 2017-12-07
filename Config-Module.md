@@ -6,7 +6,3 @@ Admin should be able to:
 * Add/delete new user(with the help of User registration module)
 * Add/delete new pharmacy
 
-Different roles:
-* Authorize bill
-* Add new patient
-* Add new transactions
