@@ -15,5 +15,6 @@
 1. Associated tasks :
       * Reduce money from patients account and credit to pharmacy's account
       * reimbursement
+           - Investigation bills (ECG, Blood Tests. etc)
 * Release the blocked amount.   (after whole prescription gets closed. = 2 pharms + reimbursements.)
 
