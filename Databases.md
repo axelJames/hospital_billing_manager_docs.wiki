@@ -29,7 +29,7 @@
 - Treatment procedures recommended (100 chars)
 - Section (General / CathLab) (Default : General) (Choose One)
 - Doctor
-- Status of treatment(Completed/Continuing/Discontinued/Expired/Referred to another Hospital)
+- Status of treatment (Completed/Continuing/Discontinued/Expired/Referred to another Hospital)
 - Remark (150 chars) 
 
  
@@ -48,3 +48,14 @@
     - Hospital stay
     - Supportive care
     - others (specify)
+
+## genericDrugs
+## pharmacyDrugs
+## prescriptions
+## pharmacyBills
+## users
+## pharmacies
+## suppliers
+- ID
+- Name
+- license number
