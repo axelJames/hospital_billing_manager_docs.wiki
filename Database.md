@@ -68,6 +68,7 @@
 - Random key
 - Patient ID ( foreign key )
 - Doctors ID ( foreign key )
+- Type (Drugs, Investigations, Procedures)
 - Prescription Object (json Object -> Array of dictionary having following entries) 
     + Generic ID (foreign Key)
     + Quantity (corresponding to Each Medicine ) (Int)
