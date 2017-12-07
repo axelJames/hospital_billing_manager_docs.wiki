@@ -23,6 +23,7 @@
 - Amount Recommended by Hospital  (7 digit Int)
 - Amount Applied from the KBF (7 digit Int)
 - Fund allocated  \* (7 digit Int)
+- Fund Allocation Order Number
 - PreAuthorized /Sanctioned () (Choose One ) \*
 - Phone number (11 digit Int)
 - Disease \* (50 chars)
