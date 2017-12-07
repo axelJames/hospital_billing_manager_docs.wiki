@@ -3,7 +3,7 @@
 - Patient name  (string max. 30) \*
 - Age of Patient (small int) \*
 - ID
-	1. ID card type ( aadhar, Ration Card, Voters ID, Driving Licence, PAN card, Others) \*
+	1. ID card type ( Aadhar, Ration Card, Voters ID, Driving Licence, PAN card, Others) \*
 	2. ID number (taken from front-end 20 chars) \*
 - Address Split into multiple fields - 
     - address 1 \*
@@ -18,7 +18,7 @@
 - Date of Application for KBF  (Date field ) (Fill from Preauthorization letter)
 - RSBY Card Number (20 Chars)
 - Name of Relative and Relationship with patient( Not Mandatory) 
-- Type of accounts( KBF/ RSBY / Ardram / self/ other) and their priorities (KBF -> primary by default , For other funds, priority can be changed. For each fund other than KBF needs Amount (Default:0)) 
+- Type of accounts( KBF/ RSBY / Ardram / self/ other) and their priorities (KBF -> primary by default, For other funds, priority can be changed. For each fund other than KBF needs Amount (Default:0)) 
 - KBF reference number (20 Chars) \*
 - Amount Recommended by Hospital  (7 digit Int)
 - Amount Applied from the KBF (7 digit Int)
@@ -30,4 +30,21 @@
 - Section (General / CathLab) (Default : General) (Choose One)
 - Doctor
 - Status of treatment(Completed/Continuing/Discontinued/Expired/Referred to another Hospital)
-- Remark (150 chars)
+- Remark (150 chars) 
+
+ 
+## transactions
+- ID
+- Patient ID 
+- Type(Bool: debit/credit)
+- Amount
+- Date of transaction
+- Purpose: any of given below
+    - Investigations
+    - Drugs
+    - Surgery
+    - Chemotherapy
+    - Radiotherapy
+    - Hospital stay
+    - Supportive care
+    - others (specify)
