@@ -13,3 +13,4 @@
 * Add new pharmacy.
 * Approve bills.
 * View patient details and expenditures
+* Make new transactions
