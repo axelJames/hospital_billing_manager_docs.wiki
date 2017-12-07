@@ -16,5 +16,6 @@
       * Reduce money from patients account and credit to pharmacy's account
       * reimbursement
            - Investigation bills (ECG, Blood Tests. etc)
+           - Drugs from other pharm
 * Release the blocked amount.   (after whole prescription gets closed. = 2 pharms + reimbursements.)
 
