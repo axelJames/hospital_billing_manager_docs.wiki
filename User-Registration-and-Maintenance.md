@@ -12,3 +12,4 @@
 * Add new medicines to the database
 * Add new pharmacy.
 * Approve bills.
+* View patient details and expenditures
