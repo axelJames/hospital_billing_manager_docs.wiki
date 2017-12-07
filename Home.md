@@ -3,3 +3,4 @@
 * [Modules](https://github.com/immkg/hospital_billing_manager/wiki/Modules)
 * [Test Cases](https://github.com/immkg/hospital_billing_manager/wiki/test_cases)
 * [Views](https://github.com/immkg/hospital_billing_manager/wiki/Views)
+* [Databases](https://github.com/immkg/hospital_billing_manager/wiki/Databases)
