@@ -44,6 +44,7 @@
 ## KBF main Account Transactions
 - Type of Transaction (Debit/ Credit)
 - cheque number / transaction number
+- Date of Transaction 
 - Account number 
 - Amount
 
@@ -75,7 +76,7 @@
 ## pharmacyDrugs  
 - brand name
 - generic id
-- prices in different pharamacies  
+- prices in different pharmacies  
 
 
 ## prescriptions
