@@ -38,6 +38,14 @@
 - Fund Allocation Order Number
 - PreAuthorized /Sanctioned () (Choose One ) \*
 
+## Patient Account Summary
+- Patient ID
+- Patient name
+- Patient Account Number
+- Amount to be received from Govt.
+- Amount Received from Govt.
+- Amount to be returned to Govt.
+- Amount Spent
 
 ## Account Balance
 - Account Number 
