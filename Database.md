@@ -46,6 +46,7 @@
 - Amount Received from Govt.
 - Amount to be returned to Govt.
 - Amount Spent
+- Amount Blocked
 
 ## Account Balance
 - Account Number 
