@@ -58,6 +58,12 @@
 - Account number 
 - Amount
 
+## Cathlab Account Transactions
+- Type of Transaction (Debit/ Credit)
+- cheque number / transaction number
+- Date of Transaction 
+- Account number 
+- Amount
 ## Patient account transactions
 - transaction ID
 - Patient ID 
