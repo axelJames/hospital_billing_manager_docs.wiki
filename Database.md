@@ -14,7 +14,8 @@
 - **phone** Phone number (11 digit Int)	
 - **relativeName**,**relationship** Name of Relative and Relationship with patient( Not Mandatory) 
 
-## patientDetails
+## patientTreatmentInfo
+- **ID** patient Id (One-One foreign key from _patientInfo_ table)
 - **disease** Disease \* (50 chars)
 - **treatments** Treatment procedures recommended (100 chars)
 - **doctor** Doctor
