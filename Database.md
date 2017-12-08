@@ -36,13 +36,13 @@ N.B.:Please be in consistent with namings in this page while designing database.
 - **amountReco** Amount Recommended by Hospital  (7 digit Int)
 - Type of accounts( KBF/ RSBY / Ardram / self/ other) and their priorities (KBF -> primary by default, For other funds, priority can be changed. For each fund other than KBF needs Amount (Default:0)) (enum?)
 - **amountApplied** Amount Applied from the KBF (7 digit Int)
-- **Patient Account Number (unique Auto increment starts with 1 ) (1x,xxx,xxx,xxx)
+- **accountNo** Patient Account Number (unique Auto increment starts with 1 ) (1x,xxx,xxx,xxx)
 - **fundAllocated** Fund allocated  \* (7 digit Int)
 - **fundOrdNo** Fund Allocation Order Number
 - **fundStatus** PreAuthorized /Sanctioned () (Choose One ) \*
 
-## Patient Account Summary
-- Patient ID
+## patientAccountSummary
+- **ID** patient Id (One-One foreign key from _patientInfo_ table)
 - Patient name
 - Patient Account Number
 - Amount to be received from Govt.
