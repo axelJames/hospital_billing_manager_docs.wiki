@@ -20,15 +20,17 @@
 - Doctor
 - Status of treatment (Completed/Continuing/Discontinued/Expired/Referred to another Hospital)
 - Remark (150 chars) 
-- RSBY Card Number (20 Chars)		
+- Section (General / CathLab) (Default : General) (Choose One)	
 - Hospital Reference Number (Fill from Preauthorization letter IP Number) (char 20) 
 - Date of admission (Date field ) (Fill from Preauthorization letter)
 - Date of discharge (Date field )
-- Date of Application for KBF  (Date field ) (Fill from Preauthorization letter)
-- Amount Recommended by Hospital  (7 digit Int)
+- Date of surgery (Date field)
+
 ## Patient Account Details
 - KBF reference number (20 Chars) \*
-- Section (General / CathLab) (Default : General) (Choose One)
+- RSBY Card Number (20 Chars)	
+- Date of Application for KBF  (Date field ) (Fill from Preauthorization letter)
+- Amount Recommended by Hospital  (7 digit Int)
 - Type of accounts( KBF/ RSBY / Ardram / self/ other) and their priorities (KBF -> primary by default, For other funds, priority can be changed. For each fund other than KBF needs Amount (Default:0)) 
 - Amount Applied from the KBF (7 digit Int)
 - Patient Account Number (unique Auto increment starts with 1 ) (1x,xxx,xxx,xxx)
@@ -113,7 +115,6 @@
 - Amount
 - Bill Number
 
-## users
 ## pharmacies
 - ID ( start from 1)(0 is INVALID)
 - Name
@@ -126,5 +127,6 @@
 - Name
 - license number
 
+## users
 
 ## roles
