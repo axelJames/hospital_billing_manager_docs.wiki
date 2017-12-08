@@ -130,6 +130,13 @@
 - Amount
 - Bill Number
 
+## Pharmacy Account Transactions
+- Pharmacy_ID
+- cheque number/ Transaction Number
+- transaction_Date
+- Amount
+- Order Number
+
 ## pharmacies
 - ID ( start from 1)(0 is INVALID)
 - Name
