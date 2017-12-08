@@ -31,7 +31,9 @@ Following will be maintained indirectly using 'Patient Account Summary' table.
 2. In 'Amount returned to govt.' field in 'Patient Account Summary ' table, add the corresponding amount. 
 
 ## Bills verified and to be settled
-1. In 
+1. In 'Patient Account Summary' table reduce 
+
+
 ## Bill settling 
 
 ## Reimbursement 
