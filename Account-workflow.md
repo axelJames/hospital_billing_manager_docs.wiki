@@ -22,15 +22,22 @@ Following will be maintained indirectly using **patientAccountSummary** table.
     - If the patient is to cath lab section, make an entry in **KBFmainTransactions** table to transfer money to cath lab account and also make an entry in **cathlabTransactions**. Make another entry in **cathlabTransactions** to transfer money to the patient account. In **patientTransactions** table make corresponding entry. Also, edit **accountBalances** table.
 
 ## When money is received from Govt.
-1. Add new Entry(row) to 'KBF main Account Transactions' Table (following steps have to done for each patient covered in following Order).Also Edit 'Account Balance' Table
-1. In 'Amount to be received from govt.' field in 'Patient Account Summary ' table, reduce the corresponding amount.
-2. In 'Amount received from govt.' field in 'Patient Account Summary ' table, add the corresponding amount. 
-3. In 'Patient Account Details' table, set the fields 'Fund allocated order number', 'Preauthorized/Sanctioned'.
+1. Add new entry(row) to **KBFmainTransactions** table (following steps have to done for each patient).Also, edit **accountBalances** table
+1. In `debtOfGovt` field of **patientAccountSummary** table, reduce the corresponding amount.
+2. In `receivedFromGovt` field of **patientAccountSummary** table, add the corresponding amount. 
+3. In **patientAccount** table, set the fields `fundOrdNo`, `fundStatus`.
 
 ## Patient discharge
-1. If the patient is in cath lab section, then in 'Patient Account transaction' table make an entry to transfer money to Cathlab account. In 'Cathlab transaction Account' Make two entries: 1. from Patient to cath lab 2. from Cathlab to KBF main account. In 'KBF main account transaction' make corresponding entry. Also Edit 'Account Balance' Table
-2. If the patient is not in Cathlab section, then in 'Patient Account transaction' table make an entry to transfer money to KBF main account. In 'KBF main account transaction' make corresponding entry. Also Edit 'Account Balance' Table
-1. In both the above cases, in 'Amount to be returned to govt.' field in 'Patient Account Summary ' table, add the corresponding amount. 
+1. If the patient is in cath lab section, then
+    1. In **patientTransactions** table make an entry to transfer money to Cathlab account.
+    2. In **cathlabTransactions**, make two entries: 1. from Patient to cath lab 2. from Cathlab to KBF main account.
+    3. In **KBFmainTransactions** make corresponding entry.
+    4. Also, edit **accountBalances** table
+2. If the patient is not in Cathlab section, then 
+    1. In **patientTransactions** table make an entry to transfer money to KBF main account. 
+    2. In **KBFmainTransactions** make corresponding entry.
+    3. Also, edit **accountBalances** table.
+1. In both the above cases, in `debtToGovt` field of **patientAccountSummary** table, add the corresponding amount. 
 
 ## After returning money to govt.
 1. In 'KBF main account transaction' add Entry Showing the transfer of Money from KBF main Account to Govt.(It can be a Bulk Transfer) (Following has to be done for each patient whose money has been returned). Also Edit 'Account Balance' Table
