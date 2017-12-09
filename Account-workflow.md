@@ -5,17 +5,21 @@
 - Cathlab account should maintain balance to be paid to suppliers.
 - Cathlab account should maintain amount to be paid back to KBF.
 
-Following will be maintained indirectly using 'Patient Account Summary' table.
+Following will be maintained indirectly using **patientAccountSummary** table.
 - KBF main account should maintain the amount preauthorized but not received from govt.
 - KBF main account should maintain the amount to be paid back to the government. 
 
 ## During patient registration
-1. Make New Entry in 'patientInfo' , 'patientTreatmentInfo' 'patientAccount', 'patientAccountSummary', 'Account Balance' tables with Unique 'PatientID' and Unique 'Account number'. All Tables are populated at once (Some data may be repeated).
-1. If preauthorized but money not received, then add the amount to the 'Amount to be received from govt.' field in 'Patient Account Summary ' table. Set the Preauthorized /sanctioned field to preauthorized and 'Fund Allocated' field in 'Patient Account Details' table.
-2. If money is received at registration time, add amount to 'Amount received from govt.' field in 'Patient Account Summary ' table. In 'Patient Account Details' table, set the fields 'Fund allocated order number', 'Preauthorized/Sanctioned' and 'Fund allocated'.
+1. Make a new entry in **patientInfo**, **patientTreatmentInfo**, **patientAccount**, **patientAccountSummary**, **accountBalances** tables with unique `ID` and unique `AccountNo` fields. All Tables are populated at once (Some data may be repeated).
+1. If the status is preauthorized but money not received, then
+    1. Add the amount to the `debtOfGovt` field in **patientAccountSummary** table.
+    1. Set the `fundStatus` field to preauthorized and `fundAllocated `field in **patientAccount** table.
+2. If money is received at registration time, then
+    1. Add the amount to `receivedFromGovt` field in **patientAccountSummary** table. 
+    1. In **patientAccount** table, set the fields `fundOrdNo`, `fundStatus` and `fundAllocated`.
 3. In both the above cases
-    - If the patient is not to cath lab section, make an entry in 'KBF main account transaction' table. In ' Patient Account Transaction' table, make corresponding entry. Also Edit 'Account Balance' Table
-    - If the patient is to cath lab section, make an entry in 'KBF main account transactions' table to transfer money to cath lab account and also make an entry in 'Cathlab account transactions'. Also, make another entry in 'Cathlab transaction account' to transfer money to the patient account. In Patient Account transaction' table make corresponding entry. Also Edit 'Account Balance' Table.
+    - If the patient is not to cath lab section, make an entry in **KBFmainTransactions** table to transfer money to patient account. In **patientTransactions** table, make corresponding entry. Also edit **accountBalances** table
+    - If the patient is to cath lab section, make an entry in **KBFmainTransactions** table to transfer money to cath lab account and also make an entry in **cathlabTransactions**. Make another entry in **cathlabTransactions** to transfer money to the patient account. In **patientTransactions** table make corresponding entry. Also, edit **accountBalances** table.
 
 ## When money is received from Govt.
 1. Add new Entry(row) to 'KBF main Account Transactions' Table (following steps have to done for each patient covered in following Order).Also Edit 'Account Balance' Table
