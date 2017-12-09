@@ -75,7 +75,6 @@ N.B.:Please be in consistent with namings in this page while designing database.
 
 ## KBFmainTransactions
 - **type** Type of Transaction (Debit/ Credit)
-- **transactionID** transaction ID increamented, unique
 - **transactionNo** cheque number / transaction number
 - **transactionDate** Date of Transaction 
 - **accountNo** Account number 
