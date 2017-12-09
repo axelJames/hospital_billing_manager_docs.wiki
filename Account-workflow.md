@@ -10,6 +10,7 @@ Following will be maintained indirectly using 'Patient Account Summary' table.
 - KBF main account should maintain the amount to be paid back to the government. 
 
 ## During patient registration
+1. Make New Entry in 'patientInfo' , 'patientTreatmentInfo' 'patientAccount', 'patientAccountSummary', 'Account Balance' tables with Unique 'PatientID' and Unique 'Account number'. All Tables are populated at once (Some data may be repeated).
 1. If preauthorized but money not received, then add the amount to the 'Amount to be received from govt.' field in 'Patient Account Summary ' table. Set the Preauthorized /sanctioned field to preauthorized and 'Fund Allocated' field in 'Patient Account Details' table.
 2. If money is received at registration time, add amount to 'Amount received from govt.' field in 'Patient Account Summary ' table. In 'Patient Account Details' table, set the fields 'Fund allocated order number', 'Preauthorized/Sanctioned' and 'Fund allocated'.
 3. In both the above cases
