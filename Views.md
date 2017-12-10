@@ -2,6 +2,10 @@
 ---
 * [Login]()
 * [Patient Registration]()
+* [Search and Find Patient Details]()
 * [Modify Patient Details]()
 * [Admin Console]()
+* [Add User]()
 * [Prescription]()
+* [Add patient expences]()
+* [Approve pending bills]()
