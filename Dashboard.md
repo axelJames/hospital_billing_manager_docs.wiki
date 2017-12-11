@@ -3,16 +3,16 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
 ### Sidepane
 - Patients
     - Patient listing.  
-        There should be options for search based on filters and pagination. The expanded tab shows the list of all patients in the order of date of registration(newest first). Options for discharge/readmission, edit and close shall be given. On closing, prompt to enter cheque number if returned amount is returned to govt. and status of treatment. On discharge, prompt for status of treatment. Store dates of the same.
+        There should be options for search based on filters and pagination. The expanded tab shows the list of all patients in the order of date of registration(newest first). Options for discharge/readmission, edit, update refund status/cheque no and close shall be given. On closing, prompt to enter cheque number if returned amount is returned to govt. and status of treatment. On discharge, prompt for status of treatment. Store dates of the same.
     - New Patient  
         The expanded view should show the form to add a new patient. It should initiate transactions as listed in the workflow.
     - Utility certificate  
-        The expanded view shows a list of patients that are discharged recently with a checkbox. It should be possible to add a cheque number and other details for the selected patients and generate utility certificate. This may also initiate the transactions for returning money to the government.
+        The expanded view shows a list of patients with search filters with a checkbox. It should be possible to add a cheque number and other details for the selected patients(if the details are not already present) and generate utility certificate. This may also initiate the transactions for returning money to the government.
     - Report  
         The expanded view may ask for some patient id and generate a report of his transactions.
 - Prescription
     - View prescriptions  
-        The expanded view may ask for some patient id and show his/her prescription details.
+        The expanded view may ask for some patient id and show his/her all prescriptions(newest first). On click, expand to full prescription along with "close" option(reason should be entered).
     - New prescription   
         The expanded view should show the form to add a new prescription. It should set the fields given in the workflow.
 - Medicines
@@ -41,6 +41,10 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
     - Add supplier
     - View suppliers  
         A list of suppliers with options for editing details and roles and delete suppliers.
+    - Backup
+        All databases.
+    - Delete old patient records
+        Delete patient records with closing date older than 6 months/ 1 year.
 - Accounts
     - KBF
     - Cathlab
