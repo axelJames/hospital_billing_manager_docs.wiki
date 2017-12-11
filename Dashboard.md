@@ -44,7 +44,7 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
 - Accounts
     - KBF
     - Cathlab
-    - Suppliers
+    - Suppliers  
         The main pane should show the details including transactions, to be given amount etc and option to transfer money.
     - Pharmacy
 
