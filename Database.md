@@ -158,5 +158,7 @@ N.B.:Please be in consistent with namings in this page while designing database.
 - Last Settled date(?)
 
 ## users
+- section
 
 ## roles
+- section based
