@@ -30,6 +30,7 @@ N.B.:Please be in consistent with namings in this page while designing database.
 
 ## patientAccount
 - **ID** patient Id (One-One foreign key from _patientInfo_ table)
+- **oderDate** date of Pre Autherisation Letter
 - **KBFrefno** KBF reference number (20 Chars) \*
 - **RSBYno** RSBY Card Number (20 Chars)	
 - **KBFAppDate** Date of Application for KBF  (Date field ) (Fill from Preauthorization letter)
@@ -38,7 +39,7 @@ N.B.:Please be in consistent with namings in this page while designing database.
 - **amountApplied** Amount Applied from the KBF (7 digit Int)
 - **accountNo** Patient Account Number (unique Auto increment starts with 1 ) (1x,xxx,xxx,xxx)
 - **fundAllocated** Fund allocated  \* (7 digit Int)
-- **fundOrdNo** Fund Allocation Order Number
+- **OrderNo** Pre Authorisation Order Number
 - **fundStatus** PreAuthorized /Sanctioned () (Choose One ) \*
 
 ## patientAccountSummary
