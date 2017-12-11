@@ -26,8 +26,9 @@ N.B.:Please be in consistent with namings in this page while designing database.
 - **refno** Hospital Reference Number (Fill from Preauthorization letter IP Number) (char 20) 
 - **admissionDate** Date of admission (Date field ) (Fill from Preauthorization letter)
 - **reopenDate** Latest date of reopening of patient Account
-- **dischargeDate** Date of discharge (Date field )
+- **dischargeDate** Latest Date of discharge (Date field )
 - **surgeryDate** Date of surgery (Date field)
+- **closingDate** Date of Discharge (Final)
 
 ## patientAccount
 - **ID** patient Id (One-One foreign key from _patientInfo_ table)
