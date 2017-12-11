@@ -40,26 +40,26 @@ Following will be maintained indirectly using **patientAccountSummary** table.
 1. In both the above cases, in `debtToGovt` field of **patientAccountSummary** table, add the corresponding amount. 
 
 ## After returning money to govt.
-1. In 'KBF main account transaction' add Entry Showing the transfer of Money from KBF main Account to Govt.(It can be a Bulk Transfer) (Following has to be done for each patient whose money has been returned). Also Edit 'Account Balance' Table
-1. In 'Amount to be returned to govt.' field in 'Patient Account Summary ' table, reduce the corresponding amount.
-2. In 'Amount returned to govt.' field in 'Patient Account Summary ' table, add the corresponding amount. 
+1. In **KBFmainTransactions** table add entry showing the transfer of money from KBF main account to Govt.(It can be a Bulk Transfer) (Following has to be done for each patient whose money has been returned). Also, edit **accountBalances** table.
+1. In `debtToGovt` field in **patientAccountSummary** table, reduce the corresponding amount. 
 
 ## Prescription generated
-1. Set the 'Total Estimated amount' in Prescription
-2. Add to 'Amount Blocked' in 'Patient Account Summary'.
+1. Set the `estimatedAmount` in **prescriptions**
+2. Add the estimated amount to `blockedAmount` in **patientAccountSummary**.
 
 ## Bills verified and to be settled
-1. In 'Patient Account Summary' table reduce the amount in 'Amount blocked' and check prescription can be closed or not. Close Prescription if possible
-2. In 'Patient Transaction Account' table, add entry from patient account to Pharmacy/suppliers . Also Edit 'Account Balance' Table.
-3. In 'Patient Account Summary', increase 'Amount Spent'
-4. In 'KBF main account transaction' Add entry showing Patient account to KBF main Account Transfer . Also Edit 'Account Balance' Table.
+1. In **patientAccountSummary** table reduce the amount in `blockedAmount` and check prescription can be closed or not. Close prescription if possible by setting the `status` field in **prescriptions**. If closing, release the blocked amount.
+2. In **patientTransactions** table, add entry indicating money transfer from patient account to pharmacy/suppliers . Also edit **accountBalances** table.
+3. In **patientAccountSummary**, increase `spentAmount`.
+4. In **KBFmainTransactions**, add entry showing tranfer from patient account to KBF main Account. Also edit **accountBalances** table.
 
 
 ## Bill settling 
-1. In 'KBF main account transaction' add entry showing (Bulk) Transfer Amount(corresponding to some number of bills) to Corresponding Pharmacy. Also Edit 'Account Balance' Table
-2. Add the corresponding Transaction to 'Pharmacy Account Transactions' Table. Also Edit 'Account Balance' Table to Add Amount to Pharmacy Account. 
+1. In **KBFmainTransactions** add entry showing (Bulk) Transfer Amount(corresponding to some number of bills) to Corresponding Pharmacy. Also edit **accountBalances** table
+2. Add the corresponding transaction to **pharmacyTransactions** table. Also edit **accountBalance** table to add the amount to Pharmacy account. 
+
 ## Reimbursement 
-1. In 'Patient Account Summary', increase 'Amount Spent'
-2. In 'Patient Transaction Account' table, add an entry with type 'debit by reimbursement'. Purpose, Bill number should be added manually. Also Edit 'Account Balance' Table.
+1. In **patientAccountSummary**, increase `spentAmount`.
+2. In **patientTransactions** table, add an entry with type 'debit by reimbursement'. Purpose, Bill number should be added manually. Also edit **accountBalances** table.
 
 
