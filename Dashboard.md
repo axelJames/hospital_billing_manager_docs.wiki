@@ -18,7 +18,8 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
 - Medicines
     - Medicine listing  
         Show the list of medicines.
-    - Add new medicine
+    - Approve add new medicine
+    - Request to add new medicine
     - Approve price change  
         The expanded view may show the list of drugs for which price change was requested. It should show the date of the request, the old price and the new price along with checkboxes for approval.
     - Add new kit  
@@ -37,6 +38,7 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
         A list of users with options for editing details and roles and delete users.
     - Add user
     - New role
+        The operator may belong to one or more sections (cath lab/general). Views should be filtered on the same.
     - Add pharmacy
     - Add supplier
     - View suppliers  
