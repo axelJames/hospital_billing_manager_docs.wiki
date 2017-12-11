@@ -10,7 +10,7 @@ Following will be maintained indirectly using **patientAccountSummary** table.
 - KBF main account should maintain the amount to be paid back to the government. 
 
 ## During patient registration
-1. Make a new entry in **patientInfo**, **patientTreatmentInfo**, **patientAccount**, **patientAccountSummary**, **accountBalances** tables with unique `ID` and unique `AccountNo` fields. All Tables are populated at once (Some data may be repeated).
+1. Make a new entry in **patients**, **patientTreatment**, **patientAccount**, **patientAccountSummary**, **accountBalances** tables with unique `ID` and unique `AccountNo` fields. All Tables are populated at once (Some data may be repeated).
 1. If the status is preauthorized but money not received, then
     1. Add the amount to the `debtOfGovt` field in **patientAccountSummary** table.
     1. Set the `fundStatus` field to preauthorized and `fundAllocated `field in **patientAccount** table.
