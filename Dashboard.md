@@ -3,7 +3,7 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
 ### Sidepane
 - Patients
     - Patient listing.  
-        The expanded tab shows the list of all patients with patients who are not discharged on top. Options for discharge, edit and delete shall be given.
+        There should be options for search based on filters and pagination. The expanded tab shows the list of all patients in the order of date of registration(newest first). Options for discharge/readmission, edit and close shall be given. On closing, prompt to enter cheque number if returned amount is returned to govt. and status of treatment. On discharge, prompt for status of treatment. Store dates of the same.
     - New Patient  
         The expanded view should show the form to add a new patient. It should initiate transactions as listed in the workflow.
     - Utility certificate  
