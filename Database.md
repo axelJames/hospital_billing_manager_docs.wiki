@@ -112,6 +112,7 @@ N.B.:Please be in consistent with namings in this page while designing database.
     + Quantity (corresponding to Each Medicine ) (Int)
     + Remarks (Dosage) (Char 50)
 - **estimatedAmount** Total Estimated Amount (INTEGER)
+- **status** open/closed
 
 ## pharmacyBills
 - **prescriptionID** Prescription ID(foreign key)
