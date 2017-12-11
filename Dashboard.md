@@ -1,0 +1,51 @@
+# Dashboard
+Sidepane will show the tabs and subtabs depending on the role of the user logged in. The main pane will display the topmost subtab expanded.
+### Sidepane
+- Patients
+    - Patient listing.  
+        The expanded tab shows the list of all patients with patients who are not discharged on top. Options for discharge, edit and delete shall be given.
+    - New Patient  
+        The expanded view should show the form to add a new patient. It should initiate transactions as listed in the workflow.
+    - Utility certificate  
+        The expanded view shows a list of patients that are discharged recently with a checkbox. It should be possible to add a cheque number and other details for the selected patients and generate utility certificate. This may also initiate the transactions for returning money to the government.
+    - Report  
+        The expanded view may ask for some patient id and generate a report of his transactions.
+- Prescription
+    - View prescriptions  
+        The expanded view may ask for some patient id and show his/her prescription details.
+    - New prescription   
+        The expanded view should show the form to add a new prescription. It should set the fields given in the workflow.
+- Medicines
+    - Medicine listing  
+        Show the list of medicines.
+    - Add new medicine
+    - Approve price change  
+        The expanded view may show the list of drugs for which price change was requested. It should show the date of the request, the old price and the new price along with checkboxes for approval.
+    - Add new kit  
+        The expanded view should be able to take in a list of medicines and a name for the kit.
+- Bills
+    - Approve bills  
+        The expanded view may contain two tabs: One without conflicts and the other with conflicts.
+    - View bills  
+        A list of all bills.
+    - Add new bill  
+        The main tab will have a form to take a new bill. This may initiate a reimbursement or transaction from patient account to KBF account if necessary.
+    - Cover letter generation  
+        The main tab can ask for a cheque number, order number etc. This initiates a transaction from KBF account to pharmacies.
+- Administrator
+    - View users  
+        A list of users with options for editing details and roles and delete users.
+    - Add user
+    - New role
+    - Add pharmacy
+    - Add supplier
+    - View suppliers  
+        A list of suppliers with options for editing details and roles and delete suppliers.
+- Accounts
+    - KBF
+    - Cathlab
+    - Suppliers
+        The main pane should show the details including transactions, to be given amount etc and option to transfer money.
+    - Pharmacy
+
+        
