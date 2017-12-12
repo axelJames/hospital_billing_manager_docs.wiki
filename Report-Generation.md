@@ -5,7 +5,7 @@
     * Date of Admission 
     * Amount Sanctioned
     + Other Details
-1. Genrate [Utilisation Certificate (KBF)](https://github.com/immkg/hospital_billing_manager/blob/master/documents/Utility%20Certificate.pdf) Details Required are
+1. Generate [Utilisation Certificate (KBF)](https://github.com/immkg/hospital_billing_manager/blob/master/documents/Utility%20Certificate.pdf) Details Required are
     * KBF reference Number
     * Patient Name, Address, IP No, Disease
     * Name of Hospital
@@ -33,7 +33,7 @@
         + Amount Refunded 
         + Cheque No
         + Dated
-1. Genrate [Covering Letter by the superintendent](https://github.com/immkg/hospital_billing_manager/blob/master/documents/PROCEEDINGS%20OF%20THE%20SUPERINTENDENT%20and%20Covering%20Letter.docx.pdf)
+1. Generate [Covering Letter by the superintendent](https://github.com/immkg/hospital_billing_manager/blob/master/documents/PROCEEDINGS%20OF%20THE%20SUPERINTENDENT%20and%20Covering%20Letter.docx.pdf)
     * Date and Letter Number 
     * Total Number of Bills Submitted - with Amount
     * Bills transferred to Cathlab Section - with Amount
@@ -42,3 +42,4 @@
 1. Detailed statements
 (to be enclosed with Covering Letter by the superintendent)
     - Detailed statement of bills ( what are the details required in generating detailed statement ❓  )
+1. Generate list of medicines for price change approval
