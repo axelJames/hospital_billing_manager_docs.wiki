@@ -158,7 +158,7 @@ N.B.:Please be in consistent with namings in this page while designing database.
 - **paymentOrderNum** (If settled stores Order No . If approved stores Draft number. Else Null)
 - **paymentOrderDate** (valid only if settled, else Null)
 
-##  Drafts
+##  draftPaymentOdrs
 - **draftNumber** 
 - **pharmacyID**
 - **pharmacyName**
