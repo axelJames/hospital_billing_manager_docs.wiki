@@ -91,6 +91,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **transactionDate** Date of Transaction 
 - **accountNo** Account number 
 - **amount** Amount
+
 ## cathlabTransactions
 - **type** Type of Transaction (Debit/ Credit)
 - **transactionNo** cheque number / transaction number
@@ -127,20 +128,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **estimatedAmount** Total Estimated Amount (INTEGER)
 - **reimbursmentOnly** Flag in case of prescription that can only be reimbursed 
 - **status** open/closed
-## procedures
-- **ID** Procedure ID (Unique Auto generated)
-- **patientID** Patient ID ( foreign key )
-- **doctorID** Doctors ID ( foreign key )
-- **prescriptionDate**
-- **procedureDate**  
-- **procedureName** 
-## supplierBills
-- **procedureID**
-- **patientID**
-- **supplierID**
-- **billNumber**
-- **amount**
-- **billDate**
+
 
 ## pharmacyBills
 - **prescriptionID** Prescription ID(foreign key)
@@ -159,26 +147,37 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **paymentOrderNum** (If settled stores Order No . If approved stores Draft number. Else Null)
 - **paymentOrderDate** (valid only if settled, else Null)
 
-##  draftPaymentOdrs
-- **draftNumber** 
-- **pharmacyID**
-- **pharmacyName**
-- **numberCathlabBills** Number of Cathlab Bills
-- **amountCathlab**
-- **numberKBFBills**  Number of KBF Section Bills
-- **amountKBF**
+## pharmacyTransactions
+- **pharmacyID** Pharmacy_ID
+- **transactionNo** cheque number/ Transaction Number
+- **transactionDate** transaction_Date
+- **amount** Amount
+- **orderNo** Order Number
 
-##  paymentOrders
-- **paymentOrderNum**
-- **paymentOrderDate** 
-- **accountNumber**
-- **pharmacyName**
-- **numberCathlabBills** Number of Cathlab Bills
-- **amountCathlab**
-- **numberKBFBills**  Number of KBF Section Bills
-- **amountKBF**
-- **ChequeNum**
-- **ChequeDate**
+## pharmacies
+- **ID** ID ( start from 1)(0 is INVALID)
+- **name** Name
+- **accountNo** Pharmacy Account Number (2x,xxx,xxx,xxx)
+- Last Settled date(?)
+
+## procedures
+- **ID** Procedure ID (Unique Auto generated)
+- **patientID** Patient ID ( foreign key )
+- **doctorID** Doctors ID ( foreign key )
+- **prescriptionDate**
+- **procedureDate**  
+- **procedureName** 
+
+## supplierBills
+- **procedureID**
+- **patientID**
+- **supplierID**
+- **billNumber**
+- **amount**
+- **billDate**
+- **status** Status ( Verified / Approved / Settled)
+- **paymentOrderNum** (If settled stores Order No . If approved stores Draft number. Else Null)
+- **paymentOrderDate** (valid only if settled, else Null)
 
 ## supplierTransactions
 - **supplierID** Supplier_ID
@@ -193,18 +192,26 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **name** Name (60 char)
 - **licenseNo** license number
 
-## pharmacyTransactions
-- **pharmacyID** Pharmacy_ID
-- **transactionNo** cheque number/ Transaction Number
-- **transactionDate** transaction_Date
-- **amount** Amount
-- **orderNo** Order Number
+##  draftPaymentOdrs
+- **draftNumber** 
+- **accountNumber**
+- **accountHolder** (pharmacy name or Supplier name) 
+- **numberCathlabBills** Number of Cathlab Bills
+- **amountCathlab**
+- **numberKBFBills**  Number of KBF Section Bills
+- **amountKBF**
 
-## pharmacies
-- **ID** ID ( start from 1)(0 is INVALID)
-- **name** Name
-- **accountNo** Pharmacy Account Number (2x,xxx,xxx,xxx)
-- Last Settled date(?)
+##  paymentOrders
+- **paymentOrderNum**
+- **paymentOrderDate** 
+- **accountNumber**
+- **accountHolder** (pharmacy name or Supplier name) 
+- **numberCathlabBills** Number of Cathlab Bills
+- **amountCathlab**
+- **numberKBFBills**  Number of KBF Section Bills
+- **amountKBF**
+- **ChequeNum**
+- **ChequeDate**
 
 ## users
 - section
