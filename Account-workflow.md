@@ -65,6 +65,6 @@ Following will be maintained indirectly using **patientAccountSummary** table.
 
 ## Reimbursement 
 1. In **patientAccountSummary**, increase `spentAmount`.
-2. In **patientTransactions** table, add an entry with type 'debit by reimbursement'. Purpose, Bill number should be added manually. Also edit **accountBalances** table.
+2. In **patientTransactions** table, add an entry with type 'debit by reimbursement'. Purpose, Bill number should be added manually with `status` Settled. Also edit **accountBalances** table.
 
 
