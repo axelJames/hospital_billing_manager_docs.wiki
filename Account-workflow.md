@@ -57,6 +57,7 @@ Following will be maintained indirectly using **patientAccountSummary** table.
 ## Bill settling 
 1. In **KBFmainTransactions** add entry showing (Bulk) Transfer Amount(corresponding to some number of bills) to Corresponding Pharmacy. Also edit **accountBalances** table
 2. Add the corresponding transaction to **pharmacyTransactions** table. Also edit **accountBalance** table to add the amount to Pharmacy account. 
+3. Set the `status` field in **pharmacyBills** table to settled.
 
 ## Reimbursement 
 1. In **patientAccountSummary**, increase `spentAmount`.
