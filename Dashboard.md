@@ -39,9 +39,12 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
        - Use check boxes to select bills to be approved. (With Select All Option)
        - On Click show Bill details
        - Display the total amount of all selected bills.
-       - Enter a Pharmacy Statement Letter number(*) and Date.
+       - Enter a Pharmacy Statement Letter number(*) and Date. 
+       - Button to view and save Draft. 
     - Settle Bills
-       
+       - view Drafts 
+           - Delete Draft
+           - Settle and Generate Payment Order, Covering Letter, Detailed Statements. Also Prompt for cheque Number and Date. 
     - View bills  (Filters: Pharmacy name, From date, To date, Status)
         A list of all bills.
         - Bill Number, Bill date, Prescription ID, Patient name and ID, Pharmacy name, Amount
