@@ -143,6 +143,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
     + Actual Price (INTEGER) (default : -1)
 - **pharmacyID** Pharmacy Id (foreign key)
 - **pharmacyName** Pharmacy Name (foreign key)
+- **ResubmittedFlag** (Default 0) (Changed to 1 if pharmacy edits conflicted bill)
 - **amount** Amount
 - **status** Status ( Discrepancy / Verified / Approved / Settled)
 - **paymentOrderNum** (If settled stores Order No . If approved stores Draft number. Else Null)
