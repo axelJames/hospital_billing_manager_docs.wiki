@@ -55,9 +55,6 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **spentAmount** Amount Spent
 - **blockedAmount** Amount Blocked
 
-## accountBalances
-- **accountNo** Account Number 
-- **balance** Balance
 
 ## patientTransactions
 - **transactionID** transaction ID incremented, unique
@@ -98,6 +95,10 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **transactionDate** Date of Transaction 
 - **accountNo** Account number 
 - **amount** Amount
+
+## accountBalances
+- **accountNo** Account Number 
+- **balance** Balance
 
 ## genericDrugs
 - **name** generic name
