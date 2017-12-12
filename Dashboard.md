@@ -35,8 +35,8 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
         
 - Bills
     - Approve bills 
-       - Choose Pharmacy(*), Bill date (from, to). Verified but not settled bills are displayed in one tab and conflicted in the other.
-       - Use check boxes to select bills to be approved. (With Select All Option)
+       - Choose Pharmacy(*), Bill date (from, to). Verified but not settled bills are displayed in one tab and conflicted in the other. (Bill Listing with same Fields as in view Bills)
+       - Use check boxes to select bills to be approved. (With Select All Option) 
        - On Click show Bill details
        - Display the total amount of all selected bills.
        - Enter a Pharmacy Statement Letter number(*) and Date. 
