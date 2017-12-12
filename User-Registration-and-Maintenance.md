@@ -30,11 +30,19 @@
     - Approve price change
     - Approve addition of new medicine
 * Admin
+    - Bulk changes in Medicine Prices (Upload from file)
 * Section clerk
+    - Approve Bills  and generate Payment Order Drafts, covering Letter , Detailed Statement of Bills 
+    - Settling Pharmacy/ Supplier Bills
+    - View Approved/ Verified Bills
 * Pharmacist(internal)
 
-* Pharmacist(external)
-
+* Pharmacist(external pharmacy)
+     - view (current version of )prescription after entering random code. Also allow Generate bills with Bill number and BillDate(Default:CurrentDate). 
+     - view own Bills (show status , billDate (from , to )filter)
+     - request to add Medicine
+     - request for price change (More than one medicine at a time) 
+     
 * Cath lab Technician
 * Nurse
 
