@@ -20,6 +20,7 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
         Show the list of medicines.
     - Approve add new medicine
     - Request to add new medicine
+    - Request to update medicine prices (Bulk)
     - Approve price change  
         The expanded view may show the list of drugs for which price change was requested. It should show the date of the request, the old price and the new price along with checkboxes for approval.
     - Add new kit  
