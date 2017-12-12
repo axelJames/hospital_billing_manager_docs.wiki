@@ -41,10 +41,12 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
        - Display the total amount of all selected bills.
        - Enter a Pharmacy Statement Letter number(*) and Date. 
        - Button to view and save Draft. 
+( In **draftPaymentOdrs** Table Add corresponding Entry. In **pharmacyBills** Change paymentOrderNum to be the `draftNumber`(forign key) of **draftPaymentOdrs** and change the status to `Approved`)
     - Settle Bills
-       - view Drafts 
-           - Delete Draft
-           - Settle and Generate Payment Order, Covering Letter, Detailed Statements. Also Prompt for cheque Number and Date. 
+       - view Drafts (Get details from **draftPaymentOdrs**)
+           - Delete Draft ( Filter Bills with `paymentOrderNum` in **pharmacyBills** matching the current `draftNumber` and status `Approved`. For all those bills clear `paymentOrderNum` to null and status to 'verified' )
+           - Settle and Generate Payment Order, Covering Letter, Detailed Statements. Also Prompt for cheque Number and Date. (Filter Bills with `paymentOrderNum` in **pharmacyBills** matching the current `draftNumber` and status `Approved`. For all those bills fill paymentOrderNumber and OrderDate and change status to `Settled`. Add Entry to **paymentOrders** Table. Delete Entry from **draftPaymentOdrs** Table. Also Add Entry to Corresponding Transaction Tables)
+
     - View bills  (Filters: Pharmacy name, From date, To date, Status)
         A list of all bills.
         - Bill Number, Bill date, Prescription ID, Patient name and ID, Pharmacy name, Amount
