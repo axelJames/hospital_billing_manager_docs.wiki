@@ -120,9 +120,23 @@ N.B.:Please be in consistent with namings in this page while designing database.
 - **prescriptionObject** Prescription Object (json Object -> Array of dictionary having following entries) 
     + Generic ID (foreign Key)
     + Quantity (corresponding to Each Medicine ) (Int)
+    + RemainingQuantity
     + Remarks (Dosage) (Char 50)
 - **estimatedAmount** Total Estimated Amount (INTEGER)
 - **status** open/closed
+## procedures
+- **ID** Procedure ID (Unique Auto generated)
+- **patientID** Patient ID ( foreign key )
+- **doctorID** Doctors ID ( foreign key )
+- **prescriptionDate**
+- **procedureName** 
+## supplierBills
+- **procedureID**
+- **patientID**
+- **supplierID**
+- **billNumber**
+- **amount**
+- **billDate**
 
 ## pharmacyBills
 - **prescriptionID** Prescription ID(foreign key)
