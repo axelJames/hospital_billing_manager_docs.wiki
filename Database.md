@@ -98,7 +98,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 
 ## accountBalances
 - **accountNo** Account Number 
-- **balance** Balance
+- **balance** Balance (For pharmacy and suppliers amount to be given for verified but not settled bills)
 
 ## genericDrugs
 - **name** generic name
