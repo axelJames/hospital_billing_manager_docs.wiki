@@ -160,7 +160,18 @@ N.B.:Please be in consistent with namings in this page while designing database.
 
 ##  Drafts
 - **draftNumber** 
-- **totalAmount**
+- **pharmacyID**
+- **pharmacyName**
+- **numberCathlabBills** Number of Cathlab Bills
+- **amountCathlab**
+- **numberKBFBills**  Number of KBF Section Bills
+- **amountKBF**
+
+##  paymentOrders
+- **paymentOrderNum**
+- **paymentOrderDate** 
+- **pharmacyID**
+- **pharmacyName**
 - **numberCathlabBills** Number of Cathlab Bills
 - **amountCathlab**
 - **numberKBFBills**  Number of KBF Section Bills
