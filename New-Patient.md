@@ -32,6 +32,6 @@
 - Remark (150 chars)
 
 ### Buttons
-- Submit
+- Submit  
     Should display a page with the details entered and a button for printing enrolment slip. It should also initiate [this](https://github.com/immkg/hospital_billing_manager/wiki/Account-workflow#during-patient-registration).
  
