@@ -116,6 +116,7 @@ N.B.:Please be in consistent with namings in this page while designing database.
 - **prescriptionDate** Prescription Date 
 - **patientID** Patient ID ( foreign key )
 - **doctorID** Doctors ID ( foreign key )
+- **section** (Cathlab / General)
 - **type** Type (Drugs, Investigations, Procedures)
 - **prescriptionObject** Prescription Object (json Object -> Array of dictionary having following entries) 
     + Generic ID (foreign Key)
@@ -142,6 +143,7 @@ N.B.:Please be in consistent with namings in this page while designing database.
 
 ## pharmacyBills
 - **prescriptionID** Prescription ID(foreign key)
+- **section** (Cathlab / General)
 - **billNo** Bill number
 - **billDate** Bill Date
 - **billObject** Bill Object (json Object -> Array of dictionary having following entries) 
