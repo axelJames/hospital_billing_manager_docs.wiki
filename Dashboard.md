@@ -33,7 +33,7 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
     - Add supplier bill
 
         
-- Bills
+- Pharmacy Bills
     - Approve bills 
        - Choose Pharmacy(*), Bill date (from, to). Verified but not settled bills are displayed in one tab and conflicted in the other. (Bill Listing with same Fields as in view Bills)
        - Use check boxes to select bills to be approved. (With Select All Option) 
@@ -54,12 +54,13 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
 
     - Add new bill  
         The main tab will have a form to take a new bill. This may initiate a reimbursement or transaction from patient account to KBF account if necessary.
-    - Cover letter generation  
-        The main tab can ask for a cheque number, order number etc. This initiates a transaction from KBF account to pharmacies.
+- Supplier Bills
+    -  Similar to Pharmacy Bills (**supplierBills**, **supplierTransactions** Table is used)
 - Administrator
     - View users  
         A list of users with options for editing details and roles and delete users.
     - Add user
+        - ( employeeID ,[Designation](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance) , Department , Name , Username , password)
     - New role
         The operator may belong to one or more sections (cath lab/general). Views should be filtered on the same.
     - Add pharmacy
