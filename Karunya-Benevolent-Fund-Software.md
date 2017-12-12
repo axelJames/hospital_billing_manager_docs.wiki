@@ -14,8 +14,8 @@
 1. There should be a provision to backup the data.
 
 ## Notes
-    There is only one fund for general category patients; which is KBF
-    For Cath Lab patients there can be multiple funds whose details should be specified at the time of registration.
+There is only one fund for general category patients; which is KBF.  
+For Cath Lab patients there can be multiple funds whose details should be specified at the time of registration.
 ## Cath Lab
 
 1. One part of the main software should be such that it can be logged into from the Cath lab.
