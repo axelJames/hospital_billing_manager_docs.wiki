@@ -83,6 +83,13 @@ N.B.:Please be in consistent with namings in this page while designing database.
 - **accountNo** Account number 
 - **amount** Amount
 
+## OtherFundTransactions
+- **type** Type of Transaction (Debit/ Credit)
+- **fundSource** Fund considered for this transaction
+- **transactionNo** cheque number / transaction number
+- **transactionDate** Date of Transaction 
+- **accountNo** Account number 
+- **amount** Amount
 ## cathlabTransactions
 - **type** Type of Transaction (Debit/ Credit)
 - **transactionNo** cheque number / transaction number
