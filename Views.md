@@ -1,6 +1,6 @@
 * [Dashboard](https://github.com/immkg/hospital_billing_manager/wiki/Dashboard)
-* [Patient listing]()
-* [New patient]() 
+* [Patient listing](https://github.com/immkg/hospital_billing_manager/wiki/Patient-listing)
+* [New patient](https://github.com/immkg/hospital_billing_manager/wiki/New-Patient) 
 * [Utility certificate]()
 * [Report]()
 * [Report Generation](https://github.com/immkg/hospital_billing_manager/wiki/Report-Generation-View)
