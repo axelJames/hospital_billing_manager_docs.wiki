@@ -44,8 +44,12 @@ Following will be maintained indirectly using **patientAccountSummary** table.
 1. In `debtToGovt` field in **patientAccountSummary** table, reduce the corresponding amount. 
 
 ## Prescription generated
-1. Set the `estimatedAmount` in **prescriptions**
-2. Add the estimated amount to `blockedAmount` in **patientAccountSummary**.
+1. Set the `estimatedAmount` in **prescriptions** 
+2. if (Estimated amount + Min Balance) is available in Patient account then 
+    1. Add the estimated amount to `blockedAmount` in **patientAccountSummary**.
+    2. Set `reimbursmentOnly` flag to 0 in **prescriptions** Table.
+3. Else 
+    1. Set `reimbursmentOnly` flag to 1 in **prescriptions** Table.
 
 ## Bills verified and to be settled
 1. In **patientAccountSummary** table reduce the amount in `blockedAmount` and check prescription can be closed or not. Close prescription if possible by setting the `status` field in **prescriptions**. If closing, release the blocked amount.
