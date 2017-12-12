@@ -12,6 +12,7 @@
 1. Should be able to take print outs in K.B.F Utility Certificate format.
 1. Should run on-line.
 1. There should be a provision to backup the data.
+
 ##Notes
     There is only one fund for general category patients; which is KBF
     For Cath Lab patients there can be multiple funds whose details should be specified at the time of registration.
