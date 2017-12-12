@@ -154,7 +154,17 @@ N.B.:Please be in consistent with namings in this page while designing database.
 - **pharmacyID** Pharmacy Id (foreign key)
 - **pharmacyName** Pharmacy Name (foreign key)
 - **amount** Amount
-- **status** Status ( Discrepancy / Verified / Settled)
+- **status** Status ( Discrepancy / Verified / Approved / Settled)
+- **paymentOrderNum** (If settled stores Order No . If approved stores Draft number. Else Null)
+- **paymentOrderDate** (valid only if settled, else Null)
+
+##  Drafts
+- **draftNumber** 
+- **totalAmount**
+- **numberCathlabBills** Number of Cathlab Bills
+- **amountCathlab**
+- **numberKBFBills**  Number of KBF Section Bills
+- **amountKBF**
 
 ## supplierTransactions
 - **supplierID** Supplier_ID
