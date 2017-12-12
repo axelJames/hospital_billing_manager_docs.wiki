@@ -24,6 +24,14 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
         The expanded view may show the list of drugs for which price change was requested. It should show the date of the request, the old price and the new price along with checkboxes for approval.
     - Add new kit  
         The expanded view should be able to take in a list of medicines and a name for the kit.
+- Cathlab
+    - Add a new procedure type
+    - Add a new procedure
+    - View procedures  
+        View the details of procedures(filtered by a patient Id) and edit the selected procedure date.
+    - Add supplier bill
+
+        
 - Bills
     - Approve bills  
         The expanded view may contain two tabs: One without conflicts and the other with conflicts.
