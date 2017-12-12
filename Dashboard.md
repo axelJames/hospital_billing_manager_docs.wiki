@@ -34,10 +34,19 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
 
         
 - Bills
-    - Approve bills  
-        The expanded view may contain two tabs: One without conflicts and the other with conflicts.
-    - View bills  
+    - Approve bills 
+       - Choose Pharmacy(*), Bill date (from, to). Verified but not settled bills are displayed in one tab and conflicted in the other.
+       - Use check boxes to select bills to be approved. (With Select All Option)
+       - On Click show Bill details
+       - Display the total amount of all selected bills.
+       - Enter a Pharmacy Statement Letter number(*) and Date.
+    - Settle Bills
+       
+    - View bills  (Filters: Pharmacy name, From date, To date, Status)
         A list of all bills.
+        - Bill Number, Bill date, Prescription ID, Patient name and ID, Pharmacy name, Amount
+        - Print Option
+
     - Add new bill  
         The main tab will have a form to take a new bill. This may initiate a reimbursement or transaction from patient account to KBF account if necessary.
     - Cover letter generation  
