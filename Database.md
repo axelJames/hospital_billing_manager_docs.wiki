@@ -130,6 +130,7 @@ N.B.:Please be in consistent with namings in this page while designing database.
 - **patientID** Patient ID ( foreign key )
 - **doctorID** Doctors ID ( foreign key )
 - **prescriptionDate**
+- **procedureDate**  
 - **procedureName** 
 ## supplierBills
 - **procedureID**
