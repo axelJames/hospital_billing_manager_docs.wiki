@@ -31,6 +31,8 @@
     - Approve addition of new medicine
 * Admin
     - Bulk changes in Medicine Prices (Upload from file)
+    - Add opening Balance for all (including patient) account and edit patientAccountSummary , Accountbalances Tables 
+   
 * Section clerk
     - Approve Bills  and generate Payment Order Drafts, covering Letter , Detailed Statement of Bills 
     - Settling Pharmacy/ Supplier Bills
@@ -38,8 +40,9 @@
 * Pharmacist(internal)
 
 * Pharmacist(external pharmacy)
-     - view (current version of )prescription after entering random code. Also allow Generate bills with Bill number and BillDate(Default:CurrentDate). 
+     - view (current version of )prescription after entering random code. Also allow Generate bills with Bill number and BillDate(Default:CurrentDate). (Select med, and change quantity given and price if modification is required. If price is higher thanthat in database, automatically generate request for price change and pop-up) 
      - view own Bills (show status , billDate (from , to )filter)
+     - Edit own Bills with conflict (only prices can be edited) (Total Bill amount should not increase than the original)
      - request to add Medicine
      - request for price change (More than one medicine at a time) 
      
