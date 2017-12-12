@@ -123,6 +123,7 @@ N.B.:Please be in consistent with namings in this page while designing database.
     + RemainingQuantity
     + Remarks (Dosage) (Char 50)
 - **estimatedAmount** Total Estimated Amount (INTEGER)
+- **reimbursmentOnly** Flag in case of prescription that can only be reimbursed 
 - **status** open/closed
 ## procedures
 - **ID** Procedure ID (Unique Auto generated)
