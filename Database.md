@@ -24,6 +24,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **status** Status of treatment (Completed/Continuing/Discontinued/Expired/Referred to another Hospital)
 - **remark** Remark (150 chars) 
 - **section** Section (General / CathLab) (Default : General) (Choose One)	
+- **CathlabNumber** (Input in case of Cathlab Patients otherwise NULL)
 - **refno** Hospital Reference Number (Fill from Preauthorization letter IP Number) (char 20) 
 - **admissionDate** Date of admission (Date field ) (Fill from Preauthorization letter)
 - **reopenDate** Latest date of reopening of patient Account
