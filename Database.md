@@ -127,6 +127,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **patientID** Patient ID ( foreign key )
 - **doctorID** Doctors ID ( foreign key )
 - **section** (Cathlab / General)
+- **fundSource** (Default: KBF) (if KBF fund balance < (Esimated amount + Minimum balance) then fundSource is "self" for General Section and For Cathlab Section it must ask for funding source ) Fund considered for this prescription
 - **type** Type (Drugs, Investigations, Procedures)
 - **prescriptionObject** Prescription Object (json Object -> Array of dictionary having following entries) 
     + Generic ID (foreign Key)
