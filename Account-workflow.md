@@ -44,13 +44,13 @@ Following will be maintained indirectly using **patientAccountSummary** table.
 1. In `debtToGovt` field in **patientAccountSummary** table, reduce the corresponding amount. 
 
 ## Prescription generated
-1. Set the `estimatedAmount` in **prescriptions** (Also set `pharmacyOrder` and `currentPharmacy` in **prescriptions** Table)
+1. Set the `estimatedAmount` in **prescriptions** (Also set `pharmacyOrder` ,`currentPharmacy`, section, etc. in **prescriptions** Table)
 2. if (Estimated amount + Min Balance) is available in Patient account then 
     1. Add the estimated amount to `blockedAmount` in **patientAccountSummary**.
     2. Set `reimbursmentOnly` flag to 0 in **prescriptions** Table.
-3. Else 
-    1. Set `reimbursmentOnly` flag to 1 in **prescriptions** Table.
-
+3. Else If `section` is `cathlab` and other funds (other than `self`) are available then generate prescription with `fundSource` set to corresponding value
+3. Else  
+    1. Set `reimbursmentOnly` flag to 1 and `fundSource` set to `self` in **prescriptions** Table. 
 ## Bills verified and to be settled
 1. In **patientAccountSummary** table reduce the amount in `blockedAmount` and check prescription can be closed or not. Close prescription if possible by setting the `status` field in **prescriptions**. If closing, release the blocked amount.
 2. In **patientTransactions** table, add entry indicating money transfer from patient account to pharmacy/suppliers . Also edit **accountBalances** table.
