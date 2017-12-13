@@ -128,6 +128,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
     + Remarks (Dosage) (Char 50)
 - **estimatedAmount** Total Estimated Amount (INTEGER)
 - **reimbursmentOnly** Flag in case of prescription that can only be reimbursed 
+- **closingReason** (Reason for closing the prescription on manual closing Default :NULL)
 - **status** open/closed
 
 
