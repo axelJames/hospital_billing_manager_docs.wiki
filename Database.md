@@ -108,6 +108,12 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **available** flag : available in one of the pharmacies?  
 
 
+## MedKits
+- json object (Containing Generic/Brand names of Medicines and their price)
+- Total Amount
+
+
+
 ## pharmacyDrugs  
 - **name** brand name
 - **genericID** generic id (many to one foreign key from _genericDrugs_ table _ID_ field 
@@ -166,6 +172,8 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **name** Name
 - **accountNo** Pharmacy Account Number (2x,xxx,xxx,xxx)
 
+## procedurelist
+- procedurename
 
 ## procedures
 - **ID** Procedure ID (Unique Auto generated)
