@@ -40,7 +40,8 @@
 * Pharmacist(internal)
 
 * Pharmacist(external pharmacy)
-     - view (current version of )prescription after entering random code. Also allow Generate bills with Bill number and BillDate(Default:CurrentDate). (Select med, and change quantity given and price if modification is required. If price is higher thanthat in database, automatically generate request for price change and pop-up) 
+     - view (current version of )prescription after entering random code. Also allow Generate bills with Bill number and BillDate(Default:CurrentDate). (Select med, and change quantity given and price if modification is required. If price is higher thanthat in database, automatically generate request for price change and pop-up)
+View is allowed only if `currentPharmacy` in **Prescriptions** is set to own `pharmacyID`. if `currentPharmacy` is not set to own `pharmacyID` then show a error "Non availability is not issued from `currentPharmacy`"
      - view own Bills (show status , billDate (from , to )filter)
      - Edit own Bills with conflict (only prices can be edited) (Total Bill amount should not increase than the original)
      - request to add Medicine
