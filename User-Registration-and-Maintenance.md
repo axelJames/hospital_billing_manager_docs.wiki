@@ -49,21 +49,34 @@
 * Cath lab Technician
 * Nurse
 
-#### Sections
-* Pharmacy
+#### Department
+* Management
+* General 
 * Cathlab
+* ExternalPharmacy
+* InternalPharmacy
 * Cardiology
 * Nephrology
 * Urology
 * Cancer
 * Surgery
 
+N.B : For Admin and Superintendent are in `Management` Department. Doctors are in * Cardiology/ Nephrology/ Urology/ Cancer/ Surgery Departments. Pharmacist are in ExternalPharmacy/ InternalPharmacy Department. Others should be either in General or Cathlab Department.
+
 #### Should be able to set different roles.
-* Approve pending bill settlements due to price changes.
+* Register Patients
+* Add Users (including Doctors)
 * Fill prescription
 * Add patient accounts.
 * Add new medicines to the database
 * Add new pharmacy.
-* Approve bills.
 * View patient details and expenditures
 * Make new transactions
+* View Cathlab Supplier Bills  in Bill list 
+* View Cathlab Pharmacy Bills  in Bill list 
+* View General Section Bills in Bill list
+* View Bills Generated specified by Pharmacy name or ID (For External Pharmacy) 
+* Add Pharmacy Bills
+* Add Supplier Bills
+* Approve pending bill settlements due to price changes.
+* Settle Bills and generate Payment Order, Covering Letter and Bill Statement
