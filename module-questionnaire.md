@@ -169,11 +169,3 @@ miscellaneous :
 * password / id / name changes for users / admin?
 * investigative procedures (blood test, scan, etc., appntment charges (if present)). for both main and cath. lab accnts, where does this addition happen?
 * 
-
-* How to Store Bundle/Kit
-    ## MedKits
-        - json object (Containing Generic/Brand names of Medicines and their price)
-        - Total Amount
-* How to Store Procedures ? Is it required ?
-    ## procedurelist
-        - procedurename
