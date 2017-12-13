@@ -229,7 +229,12 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **ChequeDate**
 
 ## users
-- section
+- **employeeID** ,
+- **Designation** [Designation (eg. Doctor, Data Entry Operator, etc.)](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance)
+- **Department** [Department](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance#department)
+- **Name**
+- **Username** 
+- **password**
 
 ## roles
 - section based
