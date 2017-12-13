@@ -131,6 +131,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **reimbursmentOnly** Flag in case of prescription that can only be reimbursed 
 - **closingReason** (Reason for closing the prescription on manual closing Default :NULL)
 - **status** open/closed
+- **currentPharmacy** (Default: 1 (Hospital Pharmacy)) (If Items are not available in current Pharmacy then change the currentPharmacy as specified in Prescription Management )
 
 
 ## pharmacyBills
@@ -162,7 +163,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **ID** ID ( start from 1)(0 is INVALID)
 - **name** Name
 - **accountNo** Pharmacy Account Number (2x,xxx,xxx,xxx)
-- Last Settled date(?)
+
 
 ## procedures
 - **ID** Procedure ID (Unique Auto generated)
