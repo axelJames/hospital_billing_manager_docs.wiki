@@ -44,7 +44,7 @@ Following will be maintained indirectly using **patientAccountSummary** table.
 1. In `debtToGovt` field in **patientAccountSummary** table, reduce the corresponding amount. 
 
 ## Prescription generated
-1. Set the `estimatedAmount` in **prescriptions** 
+1. Set the `estimatedAmount` in **prescriptions** (Also set `pharmacyOrder` and `currentPharmacy` in **prescriptions** Table)
 2. if (Estimated amount + Min Balance) is available in Patient account then 
     1. Add the estimated amount to `blockedAmount` in **patientAccountSummary**.
     2. Set `reimbursmentOnly` flag to 0 in **prescriptions** Table.
