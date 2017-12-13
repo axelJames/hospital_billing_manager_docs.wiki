@@ -2,26 +2,29 @@
 Sidepane will show the tabs and subtabs depending on the role of the user logged in. The main pane will display the topmost subtab expanded.
 ### Sidepane
 - Patients
-    - Patient listing.  
+    - Patient listing. (Tables :-> patients,patientTreatment,patientAccount,patientTransactions)
+
         There should be options for search based on filters and pagination. The expanded tab shows the list of all patients in the order of date of registration(newest first). Options for discharge/readmission, edit, update refund status/cheque no and close shall be given. On closing, prompt to enter cheque number if returned amount is returned to govt. and status of treatment. On discharge, prompt for status of treatment. Store dates of the same.
-    - New Patient  
+    - New Patient 
+(Tables :-> patients, patientTreatment, patientAccount, KBFmainTransactions, cathlabTransactions, patientTransactions, patientAccountSummary, accountBalances)
+
         The expanded view should show the form to add a new patient. It should initiate transactions as listed in the workflow.
-    - Utility certificate  
+    - Utility certificate  (Tables :-> patients, patientTreatment, patientAccount, patientTransactions)
         The expanded view shows a list of patients with search filters with a checkbox. It should be possible to add a cheque number and other details for the selected patients(if the details are not already present) and generate utility certificate. This may also initiate the transactions for returning money to the government.
-    - Report  
+    - Report   (Tables :-> patientTransactions )
         The expanded view may ask for some patient id and generate a report of his transactions.
 - Prescription
-    - View prescriptions  
-        The expanded view may ask for some patient id and show his/her all prescriptions(newest first). On click, expand to full prescription along with "close" option(reason should be entered).
-    - New prescription   
+    - View prescriptions   (Tables :-> prescriptions)
+        The expanded view may ask for some patient id and show his/her all prescriptions(newest first). On click, expand to full prescription along with "close" option(reason should be entered and stored in `closingReason` field of **prescriptions** Table).
+    - New prescription (Tables :-> prescriptions, pharmacyDrugs, genericDrugs )
         The expanded view should show the form to add a new prescription. It should set the fields given in the workflow.
 - Medicines
-    - Medicine listing  
+    - Medicine listing (Table :-> pharmacyDrugs, genericDrugs )
         Show the list of medicines.
-    - Approve add new medicine
-    - Request to add new medicine
-    - Request to update medicine prices (Bulk)
-    - Approve price change  
+    - Approve add new medicine (Table :-> pharmacyDrugs, genericDrugs )
+    - Request to add new medicine (Table :-> pharmacyDrugs, genericDrugs )
+    - Request to update medicine prices (Bulk) (Table :-> pharmacyDrugs, genericDrugs )
+    - Approve price change  (Table :-> pharmacyDrugs, genericDrugs )
         The expanded view may show the list of drugs for which price change was requested. It should show the date of the request, the old price and the new price along with checkboxes for approval.
     - Add new kit  
         The expanded view should be able to take in a list of medicines and a name for the kit.
