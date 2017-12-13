@@ -60,6 +60,8 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
 - Supplier Bills (Tables :-> supplierBills, draftPaymentOdrs, cathlabTransactions, accountBalances, supplierTransactions)
     -  Similar to Pharmacy Bills (**supplierBills**, **supplierTransactions** Table is used)
 - Administrator
+    - Bulk changes in Medicine Prices (Upload from file)
+    - Add opening Balance for all (including patient) account and edit patientAccountSummary , Accountbalances Tables 
     - View users  (Tables :-> UsersTable, RolesTable)
         A list of users with options for editing details and roles and delete users.
     - Add/Modify/delete user  (Tables :-> UsersTable, RolesTable)
