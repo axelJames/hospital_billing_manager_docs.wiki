@@ -26,12 +26,12 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
     - Request to update medicine prices (Bulk) (Table :-> pharmacyDrugs, genericDrugs )
     - Approve price change  (Table :-> pharmacyDrugs, genericDrugs )
         The expanded view may show the list of drugs for which price change was requested. It should show the date of the request, the old price and the new price along with checkboxes for approval.
-    - Add new kit  
+    - Add new kit  (Table :-> pharmacyDrugs, genericDrugs , medKits)
         The expanded view should be able to take in a list of medicines and a name for the kit.
 - Cathlab
-    - Add a new procedure type 
-    - Add a new procedure (Table :-> procedures)
-    - View procedures  (Table :-> procedures)
+    - Add a new procedure type (Table:-> procedurelist)
+    - Add a new procedure (Table :-> procedures, procedurelist)
+    - View procedures  (Table :-> procedures, procedurelist)
         View the details of procedures(filtered by a patient Id) and edit the selected procedure date.
     - Add supplier bill (Table :-> supplierBills, procedures)
 
@@ -45,8 +45,9 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
        - Enter a Pharmacy Statement Letter number(*) and Date. 
        - Button to view and save Draft. 
 ( In **draftPaymentOdrs** Table Add corresponding Entry. In **pharmacyBills** Change paymentOrderNum to be the `draftNumber`(forign key) of **draftPaymentOdrs** and change the status to `Approved`)
-    - Settle Bills
-       - view Drafts (Get details from **draftPaymentOdrs**) (Tables :-> pharmacyBills, draftPaymentOdrs, cathlabTransactions, KBFmainTransactions, accountBalances, pharmacyTransactions)
+    - Settle Bills(Tables :-> pharmacyBills, draftPaymentOdrs, cathlabTransactions, KBFmainTransactions, accountBalances, pharmacyTransactions)
+
+       - view Drafts (Get details from **draftPaymentOdrs**) 
            - Delete Draft ( Filter Bills with `paymentOrderNum` in **pharmacyBills** matching the current `draftNumber` and status `Approved`. For all those bills clear `paymentOrderNum` to null and status to 'verified' )
            - Settle and Generate Payment Order, Covering Letter, Detailed Statements. Also Prompt for cheque Number and Date. (Filter Bills with `paymentOrderNum` in **pharmacyBills** matching the current `draftNumber` and status `Approved`. For all those bills fill paymentOrderNumber and OrderDate and change status to `Settled`. Add Entry to **paymentOrders** Table. Delete Entry from **draftPaymentOdrs** Table. Also Add Entry to Corresponding Transaction Tables)
 
@@ -55,7 +56,7 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
         - Bill Number, Bill date, Prescription ID, Patient name and ID, Pharmacy name, Amount
         - Print Option
 
-    - Add new bill (Tables :-> pharmacyBills, prescriptions)
+    - Add new bill (Tables :-> pharmacyBills, prescriptions, patientTransactions, KBFTransactions)
         The main tab will have a form to take a new bill. This may initiate a reimbursement or transaction from patient account to KBF account if necessary.
 - Supplier Bills (Tables :-> supplierBills, draftPaymentOdrs, cathlabTransactions, accountBalances, supplierTransactions)
     -  Similar to Pharmacy Bills (**supplierBills**, **supplierTransactions** Table is used)
