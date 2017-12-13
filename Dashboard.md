@@ -2,7 +2,7 @@
 Sidepane will show the tabs and subtabs depending on the role of the user logged in. The main pane will display the topmost subtab expanded.
 ### Sidepane
 - Patients
-    - Patient listing. (Tables :-> patients,patientTreatment,patientAccount,patientTransactions)
+    - Patient listing. (Tables :-> patients, patientTreatment, patientAccount, patientTransactions)
 
         There should be options for search based on filters and pagination. The expanded tab shows the list of all patients in the order of date of registration(newest first). Options for discharge/readmission, edit, update refund status/cheque no and close shall be given. On closing, prompt to enter cheque number if returned amount is returned to govt. and status of treatment. On discharge, prompt for status of treatment. Store dates of the same.
     - New Patient 
@@ -29,15 +29,15 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
     - Add new kit  
         The expanded view should be able to take in a list of medicines and a name for the kit.
 - Cathlab
-    - Add a new procedure type
-    - Add a new procedure
-    - View procedures  
+    - Add a new procedure type 
+    - Add a new procedure (Table :-> procedures)
+    - View procedures  (Table :-> procedures)
         View the details of procedures(filtered by a patient Id) and edit the selected procedure date.
-    - Add supplier bill
+    - Add supplier bill (Table :-> supplierBills, procedures)
 
         
 - Pharmacy Bills
-    - Approve bills 
+    - Approve bills (Tables :-> pharmacyBills, draftPaymentOdrs)
        - Choose Pharmacy(*), Bill date (from, to). Verified but not settled bills are displayed in one tab and conflicted in the other. (Bill Listing with same Fields as in view Bills)
        - Use check boxes to select bills to be approved. (With Select All Option) 
        - On Click show Bill details
@@ -46,35 +46,36 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
        - Button to view and save Draft. 
 ( In **draftPaymentOdrs** Table Add corresponding Entry. In **pharmacyBills** Change paymentOrderNum to be the `draftNumber`(forign key) of **draftPaymentOdrs** and change the status to `Approved`)
     - Settle Bills
-       - view Drafts (Get details from **draftPaymentOdrs**)
+       - view Drafts (Get details from **draftPaymentOdrs**) (Tables :-> pharmacyBills, draftPaymentOdrs, cathlabTransactions, KBFmainTransactions, accountBalances, pharmacyTransactions)
            - Delete Draft ( Filter Bills with `paymentOrderNum` in **pharmacyBills** matching the current `draftNumber` and status `Approved`. For all those bills clear `paymentOrderNum` to null and status to 'verified' )
            - Settle and Generate Payment Order, Covering Letter, Detailed Statements. Also Prompt for cheque Number and Date. (Filter Bills with `paymentOrderNum` in **pharmacyBills** matching the current `draftNumber` and status `Approved`. For all those bills fill paymentOrderNumber and OrderDate and change status to `Settled`. Add Entry to **paymentOrders** Table. Delete Entry from **draftPaymentOdrs** Table. Also Add Entry to Corresponding Transaction Tables)
 
-    - View bills  (Filters: Pharmacy name, From date, To date, Status)
+    - View bills  (Filters: Pharmacy name, From date, To date, Status) (Tables :-> pharmacyBills)
         A list of all bills.
         - Bill Number, Bill date, Prescription ID, Patient name and ID, Pharmacy name, Amount
         - Print Option
 
-    - Add new bill  
+    - Add new bill (Tables :-> pharmacyBills, prescriptions)
         The main tab will have a form to take a new bill. This may initiate a reimbursement or transaction from patient account to KBF account if necessary.
-- Supplier Bills
+- Supplier Bills (Tables :-> supplierBills, draftPaymentOdrs, cathlabTransactions, accountBalances, supplierTransactions)
     -  Similar to Pharmacy Bills (**supplierBills**, **supplierTransactions** Table is used)
 - Administrator
-    - View users  
+    - View users  (Tables :-> UsersTable, RolesTable)
         A list of users with options for editing details and roles and delete users.
-    - Add user
+    - Add user  (Tables :-> UsersTable, RolesTable)
         - ( employeeID ,[Designation (eg. Doctor, Data Entry Operator, etc.)](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance) ,[Department](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance#department) , Name , Username , password)
-    - New role
+    - New role (Tables :-> RolesTable)
         The operator may belong to one or more sections (cath lab/general). Views should be filtered on the same.
-    - Add pharmacy
-    - Add supplier
-    - View suppliers  
+    - Add pharmacy (Tables :-> UsersTable, RolesTable)
+    - Add supplier (Tables :-> UsersTable, RolesTable)
+    - View suppliers  (Tables :-> UsersTable, RolesTable)
         A list of suppliers with options for editing details and roles and delete suppliers.
     - Backup
-        All databases.
-    - Delete old patient records
+        All databases. 
+    - Delete old patient records (Tables :-> patients, patientTreatment, patientAccount, accountBalances, patientTransactions)
+
         Delete patient records with closing date older than 6 months/ 1 year.
-- Accounts
+- Accounts (Tables :-> cathlabTransactions, KBFmainTransactions, supplierTransactions, pharmacyTransactions, accountBalances)
     - KBF
     - Cathlab
     - Suppliers  
