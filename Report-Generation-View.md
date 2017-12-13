@@ -57,4 +57,10 @@ Common parts to all reports
 * From date and To date / Month
 ### Output fields
 * Available balance
-* Expenditure during these days
+* Expenditure during these days (Show **cathlabTransaction** Table replacing Account Number with Account Holder name )
+## KBF main expenditure details
+### Input fields
+* From date and To date / Month
+### Output fields
+* Available balance
+* Expenditure during these days (Show **KBFmainTransaction** Table replacing Account Number with Account Holder name )
