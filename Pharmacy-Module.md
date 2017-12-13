@@ -20,8 +20,8 @@
         * qty. entered <= qty. given in draft. (check)
     * total amount (mandatory).
     * bill number (mandatory). 
-1. submit of edited prescription, 
-    * send draft to prescription module (which will update the prescription draft shown to the next pharmacy, etc)
+1. submit of edited prescription, (Automatic Bill Generation from the edited Prescription )
+    * send draft to prescription module (which will update the prescription draft shown to the next pharmacy, etc) (Also copy `section` from **prescription** to **pharmacyBill** , Update `RemainingQuantity` in **prescription** table)
 ###NB:
 1. As is currently practiced, pharmacist will have to mark the medicines given on the printed prescription present  with the purchaser.
 Other options : ( all these options are given as a backup plan so that if network fails, other pharmacy will still know what all medicines are yet to be given)
