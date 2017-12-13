@@ -32,7 +32,7 @@
 * Admin
     - Bulk changes in Medicine Prices (Upload from file)
     - Add opening Balance for all (including patient) account and edit patientAccountSummary , Accountbalances Tables 
-   - User Management
+   - [Adminstrator Tab](https://github.com/immkg/hospital_billing_manager/wiki/Dashboard#dashboard) 
 * Section clerk
     - Approve Bills  and generate Payment Order Drafts, covering Letter , Detailed Statement of Bills 
     - Settling Pharmacy/ Supplier Bills
@@ -54,6 +54,13 @@ View is allowed only if `currentPharmacy` in **Prescriptions** is set to own `ph
      - request for price change (More than one medicine at a time) 
      
 * Cath lab Technician
+    - Patient listing
+    - View prescription
+    - new prescription
+    - Medicine listing
+    - Add new kit(bundle)
+    - Close prescription(with doctor's on paper approval)
+    - Request to add new medicine
 * Nurse
 
 #### Department
@@ -72,18 +79,22 @@ N.B : For Admin and Superintendent are in `Management` Department. Doctors are i
 
 #### Should be able to set different roles.
 * Register Patients
-* Add Users (including Doctors)
-* Fill prescription
+* Users Maintenance 
+* View Prescription
+* Add new prescription
 * Add patient accounts.
 * Add new medicines to the database
 * Add new pharmacy.
+* Add new Supplier
 * View patient details and expenditures
-* Make new transactions
-* View Cathlab Supplier Bills  in Bill list 
-* View Cathlab Pharmacy Bills  in Bill list 
+* Make new transactions (Separate for patient, Supplier, KBF, Cathlab, Pharmacy)
+* View Cathlab Supplier Bills in Bill list 
+* View Cathlab Pharmacy Bills in Bill list 
 * View General Section Bills in Bill list
 * View Bills Generated specified by Pharmacy name or ID (For External Pharmacy) 
 * Add Pharmacy Bills
 * Add Supplier Bills
 * Approve pending bill settlements due to price changes.
+* Approve Bills and Generate Draft Payment Order
 * Settle Bills and generate Payment Order, Covering Letter and Bill Statement
+* Own Profile Management (Change password)
