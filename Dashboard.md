@@ -17,7 +17,7 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
     - View prescriptions   (Tables :-> prescriptions)
         The expanded view may ask for some patient id and show his/her all prescriptions(newest first). On click, expand to full prescription along with "close" option(reason should be entered and stored in `closingReason` field of **prescriptions** Table).
     - New prescription (Tables :-> prescriptions, pharmacyDrugs, genericDrugs )
-        The expanded view should show the form to add a new prescription. It should set the fields given in the workflow.
+        The expanded view should show the form to add a new prescription. It should set the fields given in the workflow. There should be provision to change default order of pharmacy. Show a small div for changing order of pharmacy priority (Up/Down or Dragging)
 - Medicines
     - Medicine listing (Table :-> pharmacyDrugs, genericDrugs )
         Show the list of medicines.
@@ -62,12 +62,12 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
 - Administrator
     - View users  (Tables :-> UsersTable, RolesTable)
         A list of users with options for editing details and roles and delete users.
-    - Add user  (Tables :-> UsersTable, RolesTable)
+    - Add/Modify/delete user  (Tables :-> UsersTable, RolesTable)
         - ( employeeID ,[Designation (eg. Doctor, Data Entry Operator, etc.)](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance) ,[Department](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance#department) , Name , Username , password)
     - New role (Tables :-> RolesTable)
         The operator may belong to one or more sections (cath lab/general). Views should be filtered on the same.
-    - Add pharmacy (Tables :-> UsersTable, RolesTable)
-    - Add supplier (Tables :-> UsersTable, RolesTable)
+    - Add/Modify/delete pharmacy (Tables :-> pharmacies)
+    - Add/Modify/delete supplier (Tables :-> suppliers)
     - View suppliers  (Tables :-> UsersTable, RolesTable)
         A list of suppliers with options for editing details and roles and delete suppliers.
     - Backup
