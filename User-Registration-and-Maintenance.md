@@ -32,7 +32,7 @@
 * Admin
     - Bulk changes in Medicine Prices (Upload from file)
     - Add opening Balance for all (including patient) account and edit patientAccountSummary , Accountbalances Tables 
-   
+   - User Management
 * Section clerk
     - Approve Bills  and generate Payment Order Drafts, covering Letter , Detailed Statement of Bills 
     - Settling Pharmacy/ Supplier Bills
