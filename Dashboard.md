@@ -60,7 +60,7 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
     - View users  
         A list of users with options for editing details and roles and delete users.
     - Add user
-        - ( employeeID ,[Designation](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance) , Department , Name , Username , password)
+        - ( employeeID ,[Designation](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance) ,[Department](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance#department) , Name , Username , password)
     - New role
         The operator may belong to one or more sections (cath lab/general). Views should be filtered on the same.
     - Add pharmacy
