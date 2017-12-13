@@ -108,9 +108,9 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **available** flag : available in one of the pharmacies?  
 
 
-## MedKits
-- json object (Containing Generic/Brand names of Medicines and their price)
-- Total Amount
+## medKits
+- **kitName**json object (Containing Generic/Brand names of Medicines and their price)
+- **totalAmount** 
 
 
 
