@@ -56,8 +56,8 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
         - Bill Number, Bill date, Prescription ID, Patient name and ID, Pharmacy name, Amount
         - Print Option
 
-    - Add new bill (Tables :-> pharmacyBills, prescriptions, patientTransactions, KBFTransactions)
-        The main tab will have a form to take a new bill. This may initiate a reimbursement or transaction from patient account to KBF account if necessary.
+    - Add new bill (Tables :-> pharmacyBills, prescriptions, patientTransactions, KBFTransactions) 
+        The main tab will have a form to take a new bill. This may initiate a reimbursement or transaction from patient account to KBF account if necessary. Reimbursement is only option if `reimbursementOnly` flag is set in prescription. reimbursement bills are visible only to the operator. 
 - Supplier Bills (Tables :-> supplierBills, draftPaymentOdrs, cathlabTransactions, accountBalances, supplierTransactions)
     -  Similar to Pharmacy Bills (**supplierBills**, **supplierTransactions** Table is used)
 - Administrator
