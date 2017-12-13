@@ -38,7 +38,13 @@
     - Settling Pharmacy/ Supplier Bills
     - View Approved/ Verified Bills
 * Pharmacist(internal)
-
+    - Patient listing
+    - View prescription
+    - new prescription
+    - Medicine listing
+    - Add new kit(bundle)
+    - Close prescription(with doctor's on paper approval)
+    - Request to add new medicine
 * Pharmacist(external pharmacy)
      - view (current version of )prescription after entering random code. Also allow Generate bills with Bill number and BillDate(Default:CurrentDate). (Select med, and change quantity given and price if modification is required. If price is higher thanthat in database, automatically generate request for price change and pop-up)
 View is allowed only if `currentPharmacy` in **Prescriptions** is set to own `pharmacyID`. if `currentPharmacy` is not set to own `pharmacyID` then show a error "Non availability is not issued from `currentPharmacy`"
