@@ -109,7 +109,8 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 
 
 ## medKits
-- **kitName**json object (Containing Generic/Brand names of Medicines and their price)
+- **kitName** 
+json object (Containing Generic/Brand names of Medicines and their price)
 - **totalAmount** 
 
 
