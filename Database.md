@@ -64,7 +64,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **amount** Amount
 - **transactionDate** Date of transaction
 - **billNo** Bill Number
-- **accountNumber** Account number of Pharmacy/supplier/KBF main/Cathlab Accounts
+- **accountNumber** Account number of Pharmacy/supplier/KBF main/Cathlab Accounts. For pharmacy bills Account number will be pharmacy Account NUmber. Similarly for Supplier. But for these Entry there will be corresponding entry in Cathlab/ KBF main Account Transaction which will show money transfer from Patient Account to Cathlab / KBF main Account. This is done because money to be transferred to pharmacy is held temporarily by cathlab / KBF main Account 
 - **purpose** Purpose: any of given below
     - Investigations
     - Drugs
