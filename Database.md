@@ -154,7 +154,7 @@ json object (Containing Generic/Brand names of Medicines and their price)
     + Brand Name
     + Quantity (corresponding to Each Medicine ) (Int)
     + Actual Price (INTEGER) (default : -1)
-- **pharmacyID** Pharmacy Id (foreign key)
+- **pharmacyAccountNumber**  (foreign key)
 - **pharmacyName** Pharmacy Name (foreign key)
 - **ResubmittedFlag** (Default 0) (Changed to 1 if pharmacy edits conflicted bill)
 - **amount** Amount
@@ -163,7 +163,7 @@ json object (Containing Generic/Brand names of Medicines and their price)
 - **paymentOrderDate** (valid only if settled, else Null)
 
 ## pharmacyTransactions
-- **pharmacyID** Pharmacy_ID
+- **pharmacyAccountNumber** 
 - **transactionNo** cheque number/ Transaction Number
 - **transactionDate** transaction_Date
 - **amount** Amount
@@ -175,7 +175,7 @@ json object (Containing Generic/Brand names of Medicines and their price)
 - **accountNo** Pharmacy Account Number (2x,xxx,xxx,xxx)
 
 ## procedurelist
-- procedurename
+- **procedurename**
 
 ## procedures
 - **ID** Procedure ID (Unique Auto generated)
@@ -187,8 +187,8 @@ json object (Containing Generic/Brand names of Medicines and their price)
 
 ## supplierBills
 - **procedureID**
-- **patientID**
-- **supplierID**
+- **patientAccountNumber**
+- **supplierAccountNumber**
 - **billNumber**
 - **amount**
 - **billDate**
@@ -197,7 +197,7 @@ json object (Containing Generic/Brand names of Medicines and their price)
 - **paymentOrderDate** (valid only if settled, else Null)
 
 ## supplierTransactions
-- **supplierID** Supplier_ID
+- **supplierAccountNumber** Supplier_ID
 - **transactionNo** cheque number/ Transaction Number
 - **transactionDate** transaction_Date
 - **amount** Amount
