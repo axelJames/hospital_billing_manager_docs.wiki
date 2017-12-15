@@ -64,7 +64,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **amount** Amount
 - **transactionDate** Date of transaction
 - **billNo** Bill Number
-- **pharmacyID** Pharmacy ID (Default : 0,i.e. INVALID)
+- **accountNumber** Account number of Pharmacy/supplier/KBF main/Cathlab Accounts
 - **purpose** Purpose: any of given below
     - Investigations
     - Drugs
