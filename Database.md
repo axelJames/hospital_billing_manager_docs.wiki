@@ -138,6 +138,7 @@ json object (Containing Generic/Brand names of Medicines and their price)
 - **estimatedAmount** Total Estimated Amount (INTEGER)
 - **reimbursmentOnly** Flag in case of prescription that can only be reimbursed 
 - **closingReason** (Reason for closing the prescription on manual closing Default :NULL)
+- **closedBy** ID of user who closed the prescription (if auto closed ,Auto)
 - **status** open/closed
 - **PharmacyOrder** (Priority Order set during new prescription generation ) (Array of Pharmacy ID)
 - **currentPharmacy** (Default: 1 (Hospital Pharmacy)) (If Items are not available in current Pharmacy then change the currentPharmacy as next one in pharmacyOrder, when no more Pharmacy left in PharmacyOrder set reimbursmentOnly flag )
