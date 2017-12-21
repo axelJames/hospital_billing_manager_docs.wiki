@@ -1,4 +1,4 @@
-#### Different kinds of users include:
+#### Different kinds of users(roles) include:
 * Doctors
     - Patient listing
     - View prescription
@@ -77,7 +77,7 @@ View is allowed only if `currentPharmacy` in **Prescriptions** is set to own `ph
 
 N.B : For Admin and Superintendent are in `Management` Department. Doctors are in * Cardiology/ Nephrology/ Urology/ Cancer/ Surgery Departments. Pharmacist are in ExternalPharmacy/ InternalPharmacy Department. Others should be either in General or Cathlab Department.
 
-#### Should be able to set different roles.
+#### Should be able to set different permissions.
 * Register Patients
 * Users Maintenance 
 * View Prescription
