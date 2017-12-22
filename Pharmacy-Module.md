@@ -12,11 +12,11 @@
     * pharmacist logs in with given user_name & password. 
 1. view prescription 
     * enter prescription no. & a random key ( printed on the prescription given to the patient) 
-    * validate the key & prescription number and `currentPharmacy` is own `pharmacyID`. if valid, then 
+    * validate the key & prescription number and `current_pharmacy` is own `pharmacyID`. if valid, then 
         * show prescription
     * If invalid show appropriate Error message
         * "Key and prescription no Not matching"
-        * "Non availability certificate is not issued from `currentPharmacy`" 
+        * "Non availability certificate is not issued from `current_pharmacy`" 
 1. edit prescription draft.
     * edit access to qty. of medicine provided (individual)
         * max. qty to be entered will come as placeholder in form against each medicine.

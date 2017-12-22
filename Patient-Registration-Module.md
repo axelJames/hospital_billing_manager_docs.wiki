@@ -19,7 +19,7 @@
 - Date of Application for KBF  (Date field ) (Fill from Preautherization letter)
 - RSBY Card Number (20 Chars)
 - Name of Relative and Relationship with patient( Not Mandatory) 
-- Type of accounts( KBF/ RSBY / Ardram / self/ other) and their priorities (KBF -> primary by default , For other funds, priority can be changed. For each fund other than KBF needs Amount (Default:0)) 
+- account_funds_privilage( KBF/ RSBY / Ardram / self/ other) and their priorities (KBF -> primary by default , For other funds, priority can be changed. For each fund other than KBF needs Amount (Default:0)) 
 - Order Number (20 Chars) *
 - Date of Pre-Autherisation Letter
 - KBF reference number (20 Chars) \*
