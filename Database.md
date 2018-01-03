@@ -17,7 +17,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **relative_name**,**relationship** Name of Relative and Relationship with patient( Not Mandatory) 
 
 ## patientTreatment
-- **ID** patient Id (One-One foreign key from _patientInfo_ table)
+- **ID** patient Id (One-One foreign key from _patients_ table)
 - **disease** Disease \* (50 chars)
 - **treatments** Treatment procedures recommended (100 chars)
 - **doctor** Doctor
@@ -33,7 +33,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **closing_date** Date of Discharge (Final)
 
 ## patientAccount
-- **ID** patient Id (One-One foreign key from _patientInfo_ table)
+- **ID** patient Id (One-One foreign key from _patients_ table)
 - **order_date** date of Pre Authorization Letter
 - **KBF_reference_number** KBF reference number (20 Chars) \*
 - **RSBY_number** RSBY Card Number (20 Chars)	
