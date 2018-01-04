@@ -13,8 +13,8 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
     - city \*
     - state
     - pin code	
-- **phone** Phone number (11 digit Int)	
-- **relative_name**,**relationship** Name of Relative and Relationship with patient( Not Mandatory) 
+- **phone_no** Phone number (11 digit Int)	
+- **relative_name**,**relative_relation** Name of Relative and Relationship with patient( Not Mandatory) 
 
 ## patientTreatment
 - **ID** patient Id (One-One foreign key from _patients_ table)
@@ -25,7 +25,7 @@ N.B.:Account numbers are only for internal use (It is not related to bank accoun
 - **remark** Remark (150 chars) 
 - **section** Section (General / CathLab) (Default : General) (Choose One)	
 - **cathlab_number** (Input in case of Cathlab Patients otherwise NULL)
-- **ip_number** Hospital Reference Number (Fill from Preauthorization letter IP Number) (char 20) 
+- **inpatient_number** Hospital Reference Number (Fill from Preauthorization letter IP Number) (char 20) 
 - **admission_date** Date of admission (Date field ) (Fill from Preauthorization letter)
 - **reopen_date** Latest date of reopening of patient Account
 - **discharge_date** Latest Date of discharge (Date field )
