@@ -66,7 +66,7 @@ Sidepane will show the tabs and subtabs depending on the role of the user logged
     - View users  (Tables :-> UsersTable, RolesTable)
         A list of users with options for editing details and roles and delete users.
     - Add/Modify/delete user  (Tables :-> UsersTable, RolesTable)
-        - ( employee_id ,[designation (eg. Doctor, Data Entry Operator, etc.)](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance) ,[Department](https://github.com/immkg/hospital_billing_manager/wiki/User-Registration-and-Maintenance#department) , Name , Username , password)
+        - ( employee_id ,[designation (eg. Doctor, Data Entry Operator, etc.)](https://github.com/axelJames/hospital_billing_manager_docs/wiki/User-Registration-and-Maintenance) ,[Department](https://github.com/axelJames/hospital_billing_manager_docs/wiki/User-Registration-and-Maintenance#department) , Name , Username , password)
     - New role (Tables :-> RolesTable)
         The operator may belong to one or more sections (cath lab/general). Views should be filtered on the same.
     - Add/Modify/delete pharmacy (Tables :-> pharmacies)
