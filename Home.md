@@ -1,6 +1,6 @@
 * [Karunya Benevolent Fund Software Requirements](https://github.com/axelJames/hospital_billing_manager_docs/wiki/Karunya-Benevolent-Fund-Software)
 * [Meeting Minutes](https://github.com/axelJames/hospital_billing_manager_docs/wiki/Meeting-minutes)
-* [Modules](https://github.com/axelJames/hospital_billing_manager_docsr/wiki/Modules)
+* [Modules](https://github.com/axelJames/hospital_billing_manager_docs/wiki/Modules)
 * [Test Cases](https://github.com/axelJames/hospital_billing_manager_docs/wiki/test_cases)
 * [Views](https://github.com/axelJames/hospital_billing_manager_docs/wiki/Views)
 * [Database](https://github.com/axelJames/hospital_billing_manager_docs/wiki/Database)
